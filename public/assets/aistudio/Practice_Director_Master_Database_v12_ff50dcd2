@@ -1,0 +1,511 @@
+Tier,Category,Type,Lesson Item,Description,Example
+Technique,Key,Anchor,C,Tonal center / root key of C.,"Major: RH 1-2-3-1-2-3-4 / LH 5-4-3-2-1-3-2-1 (turn 3-2-1-4-3-2-1)
+Minor: RH 1-2-3-1-2-3-4 / LH 5-4-3-2-1-3-2-1 (turn 3-2-1-4-3-2-1)
+Major Pentatonic: RH 1-2-3-1-2 / LH 3-2-1-2-1
+Minor Pentatonic: RH 1-2-3-1-2 / LH 3-2-1-2-1"
+Technique,Key,Anchor,C#/Db,Enharmonic tonal center of C sharp / D flat.,"Major: RH 2-3-1-2-3-4-1 / LH 3-2-1-4-3-2-1
+Minor: RH 3-4-1-2-3-1-2 / LH 3-2-1-4-3-2-1
+Major Pentatonic: RH 2-3-1-2-3 / LH 3-2-1-3-2
+Minor Pentatonic: RH 3-1-2-3-1 / LH 3-2-1-3-1"
+Technique,Key,Anchor,D,Tonal center / root key of D.,"Major: RH 1-2-3-1-2-3-4 / LH 5-4-3-2-1-3-2-1 (turn 3-2-1-4-3-2-1)
+Minor: RH 1-2-3-1-2-3-4 / LH 5-4-3-2-1-3-2-1 (turn 3-2-1-4-3-2-1)
+Major Pentatonic: RH 1-2-3-1-2 / LH 3-2-1-2-1
+Minor Pentatonic: RH 1-2-3-1-2 / LH 3-2-1-2-1"
+Technique,Key,Anchor,Eb,Tonal center / root key of E flat.,"Major: RH 3-1-2-3-4-1-2 / LH 3-2-1-4-3-2-1
+Minor: RH 3-1-2-3-4-1-2 / LH 3-2-1-4-3-2-1
+Major Pentatonic: RH 3-1-2-3-1 / LH 3-2-1-3-2
+Minor Pentatonic: RH 3-1-2-3-4 / LH 3-2-1-3-1"
+Technique,Key,Anchor,E,Tonal center / root key of E.,"Major: RH 1-2-3-1-2-3-4 / LH 5-4-3-2-1-3-2-1 (turn 3-2-1-4-3-2-1)
+Minor: RH 1-2-3-1-2-3-4 / LH 5-4-3-2-1-3-2-1 (turn 3-2-1-4-3-2-1)
+Major Pentatonic: RH 1-2-3-1-2 / LH 3-2-1-2-1
+Minor Pentatonic: RH 1-2-3-1-2 / LH 3-2-1-2-1"
+Technique,Key,Anchor,F,Tonal center / root key of F.,"Major: RH 1-2-3-4-1-2-3 / LH 5-4-3-2-1-3-2-1 (turn 3-2-1-4-3-2-1)
+Minor: RH 1-2-3-1-2-3-4 / LH 5-4-3-2-1-3-2-1 (turn 3-2-1-4-3-2-1)
+Major Pentatonic: RH 1-2-3-1-2 / LH 3-2-1-2-1
+Minor Pentatonic: RH 1-2-3-1-2 / LH 3-2-1-2-1"
+Technique,Key,Anchor,F#/Gb,Enharmonic tonal center of F sharp / G flat.,"Major: RH 2-3-4-1-2-3-1 / LH 4-3-2-1-3-2-1
+Minor: RH 2-3-1-2-3-4-1 / LH 4-3-2-1-3-2-1
+Major Pentatonic: RH 2-3-4-1-2 / LH 4-3-2-1-2
+Minor Pentatonic: RH 2-3-1-2-3 / LH 4-3-2-1-2"
+Technique,Key,Anchor,G,Tonal center / root key of G.,"Major: RH 1-2-3-1-2-3-4 / LH 5-4-3-2-1-3-2-1 (turn 3-2-1-4-3-2-1)
+Minor: RH 1-2-3-1-2-3-4 / LH 5-4-3-2-1-3-2-1 (turn 3-2-1-4-3-2-1)
+Major Pentatonic: RH 1-2-3-1-2 / LH 3-2-1-2-1
+Minor Pentatonic: RH 1-2-3-1-2 / LH 3-2-1-2-1"
+Technique,Key,Anchor,Ab,Tonal center / root key of A flat.,"Major: RH 3-4-1-2-3-1-2 / LH 3-2-1-4-3-2-1
+Minor: RH 3-4-1-2-3-1-2 / LH 3-2-1-4-3-2-1
+Major Pentatonic: RH 3-4-1-2-3 / LH 3-2-1-3-2
+Minor Pentatonic: RH 3-1-2-3-4 / LH 3-2-1-3-1"
+Technique,Key,Anchor,A,Tonal center / root key of A.,"Major: RH 1-2-3-1-2-3-4 / LH 5-4-3-2-1-3-2-1 (turn 3-2-1-4-3-2-1)
+Minor: RH 1-2-3-1-2-3-4 / LH 5-4-3-2-1-3-2-1 (turn 3-2-1-4-3-2-1)
+Major Pentatonic: RH 1-2-3-1-2 / LH 3-2-1-2-1
+Minor Pentatonic: RH 1-2-3-1-2 / LH 3-2-1-2-1"
+Technique,Key,Anchor,Bb,Tonal center / root key of B flat.,"Major: RH 2-1-2-3-1-2-3 / LH 3-2-1-4-3-2-1
+Minor: RH 2-1-2-3-1-2-3 / LH 3-2-1-4-3-2-1
+Major Pentatonic: RH 2-1-2-3-1 / LH 3-2-1-3-2
+Minor Pentatonic: RH 2-3-1-2-3 / LH 3-2-1-3-1"
+Technique,Key,Anchor,B,Tonal center / root key of B.,"Major: RH 1-2-3-1-2-3-4 / LH 4-3-2-1-3-2-1
+Minor: RH 1-2-3-1-2-3-4 / LH 4-3-2-1-3-2-1
+Major Pentatonic: RH 1-2-3-1-2 / LH 4-3-2-1-2
+Minor Pentatonic: RH 1-2-3-1-3 / LH 4-3-2-1-2"
+Technique,Scale Patterns,Exercise,Linear,"Playing scale notes sequentially in a straightforward, step-by-step ascending or descending order.",RH: C4-D4-E4-F4-G4-A4-B4-C5 (fingers 1-2-3-1-2-3-4-5)
+Technique,Scale Patterns,Exercise,Contrary Motion,Playing scale simultaneously with both hands moving outward in opposite directions from Middle C.,Start Middle C4: RH ascends C-D-E-F-G-A-B-C / LH descends C-B-A-G-F-E-D-C
+Technique,Scale Patterns,Exercise,Accelerating Scales,Playing the scale through progressively faster rhythmic subdivisions.,"C - D - E - F (quarters), C - D - E - F - G - A - B - C (eighths)."
+Technique,Scale Patterns,Exercise,Start/Stop,Sustaining starting target note for a quarter note duration before continuing through scale in eighth notes.,"C (quarter), D - E - F - G - A - B - C (eighths)."
+Technique,Scale Patterns,Exercise,Expanding Scales,Gradually expanding the range of the scale stepwise degree-by-degree before completing full scale.,"C - D - E - D - C, C - D - E - F - E - D - C."
+Technique,Scale Patterns,Exercise,Pivots,Alternating scale degrees while pivoting around a recurring central anchor note.,Bb - C - Bb - D - Bb - Eb - Bb - F.
+Technique,Scale Patterns,Exercise,Circular Scales,Changing directions at specific interval spans around a central anchor note to train smooth thumb-under transitions.,C - E - G - F - D - B - C - D - F - E - C.
+Technique,Scale Patterns,Exercise,Thirds,Playing diatonic thirds consecutively up the scale in unbroken scalar motion.,"C-E, D-F, E-G, F-A, G-B, A-C, B-D, C-E"
+Technique,Scale Patterns,Exercise,Broken Thirds,Traversing the scale by moving sequentially in intervals of thirds.,"C4 - E4, F4 - D4, E4 - G4, A4 - F4 (alternating ascending/descending thirds)"
+Technique,Scale Patterns,Exercise,Sixths,Playing diatonic sixths consecutively up the scale in unbroken scalar motion.,"C-A, D-B, E-C, F-D, G-E, A-F, B-G, C-A"
+Technique,Scale Patterns,Exercise,Broken Sixths,Traversing the scale by moving sequentially in broken sixths across scale degrees.,"C4 - A4, B4 - D4, E4 - C5, D5 - F4 (alternating ascending/descending sixths)"
+Technique,Scale Patterns,Exercise,Chords,Playing diatonic triads or seventh chords consecutively up the scale.,Cmaj7 - Dm7 - Em7 - Fmaj7 - G7 - Am7 - Bm7b5 - Cmaj7
+Technique,Scale Patterns,Exercise,Harmonized Chords,Playing diatonic block triads sequentially up every degree of the scale with both hands.,Play Cmaj (C-E-G) -> Dm (D-F-A) -> Em (E-G-B) -> Fmaj (F-A-C)
+Technique,Arpeggios,Exercise,Standard Arpeggios,Outlining 1-3-5-8 chord tones sequentially ascending and descending across continuous multi-octaves.,RH: C3-E3-G3-C4 (fingers 1-2-3-1 crossing thumb under) up to C5
+Technique,Arpeggios,Exercise,Diatonic Arpeggiated Triads,Running individual 3-note triad arpeggios up every degree of the scale.,"LH: C-G-E / RH: C-E-G, LH: D-A-F / RH: D-F-A"
+Technique,Arpeggios,Exercise,Triad Inversion Arpeggios,"Arpeggiating through all three triad inversions (Root, 1st inv, 2nd inv) sequentially across octaves.",C - C/E - C/G | C-E-G-E-G-C-G-C-E
+Technique,Arpeggios,Exercise,Triad Quality Chain,Cycling arpeggiated and block forms through all 7 triad qualities on a single root pitch.,C - Cm - C° - Cm - C - C+ - C
+Technique,Arpeggios,Exercise,Arpeggiated Cadences,Arpeggiating standard cadential progressions (I-IV-V-I) alternating between root and inverted positions.,C - F/C - C - G/B - G7/B - C
+Technique,Arpeggios,Exercise,Four-Note 7th Arpeggios,Arpeggiating four-note 7th chord shapes through all inversions across the keyboard.,[C-E-G-B] | C-E-G-B-E-G-B-C (ascending through inversions)
+Technique,Arpeggios,Exercise,Four-Note Alternate Arpeggios,Alternating arpeggiated note orders for four-note inverted 7th chords in continuous motion.,C-G-E-C-E-A-F-C
+Technique,Arpeggios,Exercise,Arpeggiated Spread,Sweeping an open-voiced triad from low bass to high treble in one continuous rolling gesture.,"LH plays Root-5th (C2-G2), RH takes over 3rd-Root-5th (E3-C4-G4)"
+Technique,Advanced Patterns,Exercise,Approach & Pivot (3rds),Playing a half-step chromatic approach note prior to the first note of each diatonic third.,"B - C - E, C# - D - F, D# - E - G"
+Technique,Advanced Patterns,Exercise,Approach & Pivot (Triads),Playing a half-step chromatic approach note prior to the root of each diatonic triad.,"B - C - E - G, C# - D - F - A, D# - E - G - B"
+Technique,Advanced Patterns,Exercise,Approach & Pivot (Chords),Playing a half-step chromatic approach note prior to the root of each diatonic 7th chord.,"B - C - E - G - B, C# - D - F - A - C"
+Technique,Advanced Patterns,Exercise,Broken Triads,"Outlining diatonic triads up the scale by arpeggiating root, 3rd, 5th, and returning to 3rd.","C - E - G - E, D - F - A - F, E - G - B - G"
+Technique,Advanced Patterns,Exercise,Broken 7th Chords,"Outlining diatonic 7th chords by playing root, 3rd, 5th, and 7th sequentially up the scale.","Cmaj7 (C-E-G-B), Dm7 (D-F-A-C), Em7 (E-G-B-D)"
+Technique,Advanced Patterns,Exercise,Chord Rows,"Shifting one note at a time through triad shapes from augmented to major, Minor, and diminished while stepping down whole-tone intervals in the bass.",C+ (C-E-G#) -> C (C-E-G) -> Cm (C-Eb-G) -> C° (C-Eb-Gb).
+Technique,Advanced Patterns,Exercise,Double Thirds,Playing the scale using harmonized parallel thirds in single-note lines or two-note blocks.,(C+E) - (D+F) - (E+G) - (F+A).
+Technique,Advanced Patterns,Exercise,Double Sixths,Playing the scale harmonized in double sixths moving stepwise.,(C+A) - (D+B) - (E+C) - (F+D).
+Technique,Advanced Patterns,Exercise,Repeated Sixths,Alternating between blocked and broken sixths over a 2-to-1 repeated note pattern across scale degrees.,C - C - (C+A) - D - D - (D+B) - E - E - (E+C).
+Technique,Advanced Patterns,Exercise,Octaves,Playing the scale line in parallel octaves across both hands or within a single hand.,(C3+C4) - (D3+D4) - (E3+E4) - (F3+F4).
+Technique,Advanced Patterns,Exercise,Chromatic Octaves,Playing continuous solid octave intervals ascending chromatically by half-steps.,RH: C4+C5 -> C#4+C#5 -> D4+D5 (fingers 1+5)
+Technique,Advanced Patterns,Exercise,Trills (Slowed-Down Pairs),"Practicing controlled, slowed-down lower and upper neighbor-note pairs over 7th chords, cycling through fourths and fifths.",C - D - C - D (eighths) -> C-D-C-D-C-D-C-D (16ths) over Cmaj7.
+Technique,Advanced Patterns,Exercise,Turnaround Chains,Chaining neighbor-note loops around a target pitch before stepping down into the next target tone across keys.,B - C - D - C -> A - Bb - C - Bb -> G - A - Bb - A.
+Technique,Advanced Patterns,Exercise,Broken Intervals / Zigzag Seventh Chords,"Playing 7th chords in a broken, zigzag pattern across intervals while cycling through the circle of fifths.",C - F - E - B | F - Bb - A - E | Bb - Eb - D - A over 7th chords.
+Technique,Advanced Patterns,Exercise,Triads 3-over-4,Playing triad patterns grouped across a 3-over-4 rhythmic feel or cross-rhythm.,"Bb - D - F, C - Eb - G, D - F - A."
+Technique,Advanced Patterns,Exercise,2-5-1 Mirrored Pairs (Outward Contrary Motion),Repeating pairs of notes moving outward in contrary motion between both hands over a 2-5-1 progression.,LH: D3-C3-B2-A2 | RH: D4-E4-F4-G4 over Dm7 - G7 - Cmaj7.
+Technique,Advanced Patterns,Exercise,Harp Arpeggios,"Breaking up 7th chords across both hands with pedal, descending whole steps to create a fluid harp-like texture.",LH: [C-G] / RH: [Bb-Eb-G] -> LH: [Bb-F] / RH: [Ab-Db-F].
+Technique,Advanced Patterns,Exercise,Bitonal Arpeggios,"Breaking chords across octaves while shifting through major, Minor, and whole-step key changes with long thumb slides.",C - G - E - C -> Db - Ab - F - Db -> Eb - Bb - G - Eb.
+Repertoire,Repertoire,Anchor,A Holly Jolly Christmas,Repertoire study and performance piece: A Holly Jolly Christmas.,Standard lead sheet performance of A Holly Jolly Christmas.
+Repertoire,Repertoire,Anchor,A Mighty Fortress Is Our God,Repertoire study and performance piece: A Mighty Fortress Is Our God.,Standard lead sheet performance of A Mighty Fortress Is Our God.
+Repertoire,Repertoire,Anchor,Abide With Me,Repertoire study and performance piece: Abide With Me.,Standard lead sheet performance of Abide With Me.
+Repertoire,Repertoire,Anchor,Ain't Misbehavin',Repertoire study and performance piece: Ain't Misbehavin'.,Standard lead sheet performance of Ain't Misbehavin'.
+Repertoire,Repertoire,Anchor,All Creatures Of Our God And King,Repertoire study and performance piece: All Creatures Of Our God And King.,Standard lead sheet performance of All Creatures Of Our God And King.
+Repertoire,Repertoire,Anchor,All Earth To Him (Psalm 22),Repertoire study and performance piece: All Earth To Him (Psalm 22).,Standard lead sheet performance of All Earth To Him (Psalm 22).
+Repertoire,Repertoire,Anchor,All Glory Be To Christ,Repertoire study and performance piece: All Glory Be To Christ.,Standard lead sheet performance of All Glory Be To Christ.
+Repertoire,Repertoire,Anchor,All Hail The Power Of Jesus' Name,Repertoire study and performance piece: All Hail The Power Of Jesus' Name.,Standard lead sheet performance of All Hail The Power Of Jesus' Name.
+Repertoire,Repertoire,Anchor,All I Have Is Christ,Repertoire study and performance piece: All I Have Is Christ.,Standard lead sheet performance of All I Have Is Christ.
+Repertoire,Repertoire,Anchor,All The Way My Savior Leads Me,Repertoire study and performance piece: All The Way My Savior Leads Me.,Standard lead sheet performance of All The Way My Savior Leads Me.
+Repertoire,Repertoire,Anchor,Amazing Grace,Repertoire study and performance piece: Amazing Grace.,Standard lead sheet performance of Amazing Grace.
+Repertoire,Repertoire,Anchor,Ancient Of Days,Repertoire study and performance piece: Ancient Of Days.,Standard lead sheet performance of Ancient Of Days.
+Repertoire,Repertoire,Anchor,Angels We Have Heard On High,Repertoire study and performance piece: Angels We Have Heard On High.,Standard lead sheet performance of Angels We Have Heard On High.
+Repertoire,Repertoire,Anchor,"Angels, From The Realms Of Glory","Repertoire study and performance piece: Angels, From The Realms Of Glory.","Standard lead sheet performance of Angels, From The Realms Of Glory."
+Repertoire,Repertoire,Anchor,Are You Washed In The Blood,Repertoire study and performance piece: Are You Washed In The Blood.,Standard lead sheet performance of Are You Washed In The Blood.
+Repertoire,Repertoire,Anchor,As With Gladness Men Of Old,Repertoire study and performance piece: As With Gladness Men Of Old.,Standard lead sheet performance of As With Gladness Men Of Old.
+Repertoire,Repertoire,Anchor,Auld Lang Syne,Repertoire study and performance piece: Auld Lang Syne.,Standard lead sheet performance of Auld Lang Syne.
+Repertoire,Repertoire,Anchor,Autumn Leaves,Repertoire study and performance piece: Autumn Leaves.,Standard lead sheet performance of Autumn Leaves.
+Repertoire,Repertoire,Anchor,Away In A Manger,Repertoire study and performance piece: Away In A Manger.,Standard lead sheet performance of Away In A Manger.
+Repertoire,Repertoire,Anchor,Away In A Manger Cradle Song,Repertoire study and performance piece: Away In A Manger Cradle Song.,Standard lead sheet performance of Away In A Manger Cradle Song.
+Repertoire,Repertoire,Anchor,"Baby, It'S Cold Outside","Repertoire study and performance piece: Baby, It'S Cold Outside.","Standard lead sheet performance of Baby, It'S Cold Outside."
+Repertoire,Repertoire,Anchor,"Be Still, My Soul","Repertoire study and performance piece: Be Still, My Soul.","Standard lead sheet performance of Be Still, My Soul."
+Repertoire,Repertoire,Anchor,Be Thou My Vision,Repertoire study and performance piece: Be Thou My Vision.,Standard lead sheet performance of Be Thou My Vision.
+Repertoire,Repertoire,Anchor,Behold The Lamb,Repertoire study and performance piece: Behold The Lamb.,Standard lead sheet performance of Behold The Lamb.
+Repertoire,Repertoire,Anchor,"Behold, Bless The Lord (Psalm 134)","Repertoire study and performance piece: Behold, Bless The Lord (Psalm 134).","Standard lead sheet performance of Behold, Bless The Lord (Psalm 134)."
+Repertoire,Repertoire,Anchor,Blessed Assurance,Repertoire study and performance piece: Blessed Assurance.,Standard lead sheet performance of Blessed Assurance.
+Repertoire,Repertoire,Anchor,Blue Christmas,Repertoire study and performance piece: Blue Christmas.,Standard lead sheet performance of Blue Christmas.
+Repertoire,Repertoire,Anchor,"Brethren, We Have Met To Worship","Repertoire study and performance piece: Brethren, We Have Met To Worship.","Standard lead sheet performance of Brethren, We Have Met To Worship."
+Repertoire,Repertoire,Anchor,But Beautiful,Repertoire study and performance piece: But Beautiful.,Standard lead sheet performance of But Beautiful.
+Repertoire,Repertoire,Anchor,Call Jehovah Your Salvation (Psalm 91),Repertoire study and performance piece: Call Jehovah Your Salvation (Psalm 91).,Standard lead sheet performance of Call Jehovah Your Salvation (Psalm 91).
+Repertoire,Repertoire,Anchor,Carol Of The Bells,Repertoire study and performance piece: Carol Of The Bells.,Standard lead sheet performance of Carol Of The Bells.
+Repertoire,Repertoire,Anchor,Christ Is Mine Forevermore,Repertoire study and performance piece: Christ Is Mine Forevermore.,Standard lead sheet performance of Christ Is Mine Forevermore.
+Repertoire,Repertoire,Anchor,Christ Our Hope In Life And Death,Repertoire study and performance piece: Christ Our Hope In Life And Death.,Standard lead sheet performance of Christ Our Hope In Life And Death.
+Repertoire,Repertoire,Anchor,Christ Shall Have Dominion (Psalm 72),Repertoire study and performance piece: Christ Shall Have Dominion (Psalm 72).,Standard lead sheet performance of Christ Shall Have Dominion (Psalm 72).
+Repertoire,Repertoire,Anchor,Christ The Lord Is Risen Today,Repertoire study and performance piece: Christ The Lord Is Risen Today.,Standard lead sheet performance of Christ The Lord Is Risen Today.
+Repertoire,Repertoire,Anchor,Christ The True And Better,Repertoire study and performance piece: Christ The True And Better.,Standard lead sheet performance of Christ The True And Better.
+Repertoire,Repertoire,Anchor,Christ Was Born On Christmas Day,Repertoire study and performance piece: Christ Was Born On Christmas Day.,Standard lead sheet performance of Christ Was Born On Christmas Day.
+Repertoire,Repertoire,Anchor,Christ Will Be My Hideaway,Repertoire study and performance piece: Christ Will Be My Hideaway.,Standard lead sheet performance of Christ Will Be My Hideaway.
+Repertoire,Repertoire,Anchor,Christ Will Be My Hideaway (Psalm 91),Repertoire study and performance piece: Christ Will Be My Hideaway (Psalm 91).,Standard lead sheet performance of Christ Will Be My Hideaway (Psalm 91).
+Repertoire,Repertoire,Anchor,Christmas Is Coming,Repertoire study and performance piece: Christmas Is Coming.,Standard lead sheet performance of Christmas Is Coming.
+Repertoire,Repertoire,Anchor,Christmas Time Is Here,Repertoire study and performance piece: Christmas Time Is Here.,Standard lead sheet performance of Christmas Time Is Here.
+Repertoire,Repertoire,Anchor,Come People Of God Lead Sheet (A),Repertoire study and performance piece: Come People Of God Lead Sheet (A).,Standard lead sheet performance of Come People Of God Lead Sheet (A).
+Repertoire,Repertoire,Anchor,"Come Ye Sinners, Poor And Needy","Repertoire study and performance piece: Come Ye Sinners, Poor And Needy.","Standard lead sheet performance of Come Ye Sinners, Poor And Needy."
+Repertoire,Repertoire,Anchor,"Come, Christians, Join To Sing","Repertoire study and performance piece: Come, Christians, Join To Sing.","Standard lead sheet performance of Come, Christians, Join To Sing."
+Repertoire,Repertoire,Anchor,"Come, Thou Fount Of Every Blessing","Repertoire study and performance piece: Come, Thou Fount Of Every Blessing.","Standard lead sheet performance of Come, Thou Fount Of Every Blessing."
+Repertoire,Repertoire,Anchor,"Come, Thou Long Expected Jesus","Repertoire study and performance piece: Come, Thou Long Expected Jesus.","Standard lead sheet performance of Come, Thou Long Expected Jesus."
+Repertoire,Repertoire,Anchor,Crown Him With Many Crowns,Repertoire study and performance piece: Crown Him With Many Crowns.,Standard lead sheet performance of Crown Him With Many Crowns.
+Repertoire,Repertoire,Anchor,Dance Of The Sugar Plum Fairy,Repertoire study and performance piece: Dance Of The Sugar Plum Fairy.,Standard lead sheet performance of Dance Of The Sugar Plum Fairy.
+Repertoire,Repertoire,Anchor,Deck The Halls,Repertoire study and performance piece: Deck The Halls.,Standard lead sheet performance of Deck The Halls.
+Repertoire,Repertoire,Anchor,Ding Dong Merrily On High,Repertoire study and performance piece: Ding Dong Merrily On High.,Standard lead sheet performance of Ding Dong Merrily On High.
+Repertoire,Repertoire,Anchor,Down At The Cross,Repertoire study and performance piece: Down At The Cross.,Standard lead sheet performance of Down At The Cross.
+Repertoire,Repertoire,Anchor,Ever And Aye (Psalm 136),Repertoire study and performance piece: Ever And Aye (Psalm 136).,Standard lead sheet performance of Ever And Aye (Psalm 136).
+Repertoire,Repertoire,Anchor,Fairest Lord Jesus,Repertoire study and performance piece: Fairest Lord Jesus.,Standard lead sheet performance of Fairest Lord Jesus.
+Repertoire,Repertoire,Anchor,Fly Me To The Moon,Repertoire study and performance piece: Fly Me To The Moon.,Standard lead sheet performance of Fly Me To The Moon.
+Repertoire,Repertoire,Anchor,Free From The Law,Repertoire study and performance piece: Free From The Law.,Standard lead sheet performance of Free From The Law.
+Repertoire,Repertoire,Anchor,"Free From The Law, O Happy Condition","Repertoire study and performance piece: Free From The Law, O Happy Condition.","Standard lead sheet performance of Free From The Law, O Happy Condition."
+Repertoire,Repertoire,Anchor,Frosty The Snow Man,Repertoire study and performance piece: Frosty The Snow Man.,Standard lead sheet performance of Frosty The Snow Man.
+Repertoire,Repertoire,Anchor,Gentle Mary Laid Her Child G MajorL,Repertoire study and performance piece: Gentle Mary Laid Her Child G MajorL.,Standard lead sheet performance of Gentle Mary Laid Her Child G MajorL.
+Repertoire,Repertoire,Anchor,Glorify Thy Name,Repertoire study and performance piece: Glorify Thy Name.,Standard lead sheet performance of Glorify Thy Name.
+Repertoire,Repertoire,Anchor,"Go, Tell It On The Mountain","Repertoire study and performance piece: Go, Tell It On The Mountain.","Standard lead sheet performance of Go, Tell It On The Mountain."
+Repertoire,Repertoire,Anchor,God Moves In A Mysterious Way,Repertoire study and performance piece: God Moves In A Mysterious Way.,Standard lead sheet performance of God Moves In A Mysterious Way.
+Repertoire,Repertoire,Anchor,"God Of Mercy, God Of Grace (Psalm 67)","Repertoire study and performance piece: God Of Mercy, God Of Grace (Psalm 67).","Standard lead sheet performance of God Of Mercy, God Of Grace (Psalm 67)."
+Repertoire,Repertoire,Anchor,God Rest Ye Merry Gentlemen,Repertoire study and performance piece: God Rest Ye Merry Gentlemen.,Standard lead sheet performance of God Rest Ye Merry Gentlemen.
+Repertoire,Repertoire,Anchor,God Rest You Merry Gentlemen,Repertoire study and performance piece: God Rest You Merry Gentlemen.,Standard lead sheet performance of God Rest You Merry Gentlemen.
+Repertoire,Repertoire,Anchor,"Good Christian Men, Rejoice","Repertoire study and performance piece: Good Christian Men, Rejoice.","Standard lead sheet performance of Good Christian Men, Rejoice."
+Repertoire,Repertoire,Anchor,Good King Wenceslas,Repertoire study and performance piece: Good King Wenceslas.,Standard lead sheet performance of Good King Wenceslas.
+Repertoire,Repertoire,Anchor,Grace Greater Than Our Sin,Repertoire study and performance piece: Grace Greater Than Our Sin.,Standard lead sheet performance of Grace Greater Than Our Sin.
+Repertoire,Repertoire,Anchor,Great Is Thy Faithfulness,Repertoire study and performance piece: Great Is Thy Faithfulness.,Standard lead sheet performance of Great Is Thy Faithfulness.
+Repertoire,Repertoire,Anchor,Grown Up Christmas List,Repertoire study and performance piece: Grown Up Christmas List.,Standard lead sheet performance of Grown Up Christmas List.
+Repertoire,Repertoire,Anchor,Happy Holiday,Repertoire study and performance piece: Happy Holiday.,Standard lead sheet performance of Happy Holiday.
+Repertoire,Repertoire,Anchor,Happy Xmas (War Is Over),Repertoire study and performance piece: Happy Xmas (War Is Over).,Standard lead sheet performance of Happy Xmas (War Is Over).
+Repertoire,Repertoire,Anchor,Hark The Herald Angel Sings,Repertoire study and performance piece: Hark The Herald Angel Sings.,Standard lead sheet performance of Hark The Herald Angel Sings.
+Repertoire,Repertoire,Anchor,Hark! The Herald Angels Sing,Repertoire study and performance piece: Hark! The Herald Angels Sing.,Standard lead sheet performance of Hark! The Herald Angels Sing.
+Repertoire,Repertoire,Anchor,Have Faith In God,Repertoire study and performance piece: Have Faith In God.,Standard lead sheet performance of Have Faith In God.
+Repertoire,Repertoire,Anchor,"Have Thine Own Way, Lord","Repertoire study and performance piece: Have Thine Own Way, Lord.","Standard lead sheet performance of Have Thine Own Way, Lord."
+Repertoire,Repertoire,Anchor,Have Yourself A Merry Little Christmas,Repertoire study and performance piece: Have Yourself A Merry Little Christmas.,Standard lead sheet performance of Have Yourself A Merry Little Christmas.
+Repertoire,Repertoire,Anchor,He Leadeth Me! O Blessed Thought,Repertoire study and performance piece: He Leadeth Me! O Blessed Thought.,Standard lead sheet performance of He Leadeth Me! O Blessed Thought.
+Repertoire,Repertoire,Anchor,"He Rules, He Reigns","Repertoire study and performance piece: He Rules, He Reigns.","Standard lead sheet performance of He Rules, He Reigns."
+Repertoire,Repertoire,Anchor,He Will Hold Me Fast,Repertoire study and performance piece: He Will Hold Me Fast.,Standard lead sheet performance of He Will Hold Me Fast.
+Repertoire,Repertoire,Anchor,Heaven's Jubilee,Repertoire study and performance piece: Heaven's Jubilee.,Standard lead sheet performance of Heaven's Jubilee.
+Repertoire,Repertoire,Anchor,Here Comes Santa Claus,Repertoire study and performance piece: Here Comes Santa Claus.,Standard lead sheet performance of Here Comes Santa Claus.
+Repertoire,Repertoire,Anchor,Higher Ground,Repertoire study and performance piece: Higher Ground.,Standard lead sheet performance of Higher Ground.
+Repertoire,Repertoire,Anchor,His Mercy Is More,Repertoire study and performance piece: His Mercy Is More.,Standard lead sheet performance of His Mercy Is More.
+Repertoire,Repertoire,Anchor,"Holy, Holy, Holy","Repertoire study and performance piece: Holy, Holy, Holy.","Standard lead sheet performance of Holy, Holy, Holy."
+Repertoire,Repertoire,Anchor,Home For The Holidays,Repertoire study and performance piece: Home For The Holidays.,Standard lead sheet performance of Home For The Holidays.
+Repertoire,Repertoire,Anchor,How Deep The Father's Love For Us,Repertoire study and performance piece: How Deep The Father's Love For Us.,Standard lead sheet performance of How Deep The Father's Love For Us.
+Repertoire,Repertoire,Anchor,How Firm A Foundation,Repertoire study and performance piece: How Firm A Foundation.,Standard lead sheet performance of How Firm A Foundation.
+Repertoire,Repertoire,Anchor,How Great Thou Art,Repertoire study and performance piece: How Great Thou Art.,Standard lead sheet performance of How Great Thou Art.
+Repertoire,Repertoire,Anchor,I Am Resolved,Repertoire study and performance piece: I Am Resolved.,Standard lead sheet performance of I Am Resolved.
+Repertoire,Repertoire,Anchor,"I Am Thine, O Lord","Repertoire study and performance piece: I Am Thine, O Lord.","Standard lead sheet performance of I Am Thine, O Lord."
+Repertoire,Repertoire,Anchor,I Heard The Bells On Christmas Day,Repertoire study and performance piece: I Heard The Bells On Christmas Day.,Standard lead sheet performance of I Heard The Bells On Christmas Day.
+Repertoire,Repertoire,Anchor,I Know That My Redeemer Lives,Repertoire study and performance piece: I Know That My Redeemer Lives.,Standard lead sheet performance of I Know That My Redeemer Lives.
+Repertoire,Repertoire,Anchor,I Know Whom I Have Believed,Repertoire study and performance piece: I Know Whom I Have Believed.,Standard lead sheet performance of I Know Whom I Have Believed.
+Repertoire,Repertoire,Anchor,I Love To Tell The Story,Repertoire study and performance piece: I Love To Tell The Story.,Standard lead sheet performance of I Love To Tell The Story.
+Repertoire,Repertoire,Anchor,I Need Thee Every Hour,Repertoire study and performance piece: I Need Thee Every Hour.,Standard lead sheet performance of I Need Thee Every Hour.
+Repertoire,Repertoire,Anchor,I Saw Three Ships,Repertoire study and performance piece: I Saw Three Ships.,Standard lead sheet performance of I Saw Three Ships.
+Repertoire,Repertoire,Anchor,I Stand Amazed In The Presence,Repertoire study and performance piece: I Stand Amazed In The Presence.,Standard lead sheet performance of I Stand Amazed In The Presence.
+Repertoire,Repertoire,Anchor,I'Ll Be Home For Christmas,Repertoire study and performance piece: I'Ll Be Home For Christmas.,Standard lead sheet performance of I'Ll Be Home For Christmas.
+Repertoire,Repertoire,Anchor,If I Were A Bell,Repertoire study and performance piece: If I Were A Bell.,Standard lead sheet performance of If I Were A Bell.
+Repertoire,Repertoire,Anchor,In Christ Alone,Repertoire study and performance piece: In Christ Alone.,Standard lead sheet performance of In Christ Alone.
+Repertoire,Repertoire,Anchor,In The Bleak Midwinter,Repertoire study and performance piece: In The Bleak Midwinter.,Standard lead sheet performance of In The Bleak Midwinter.
+Repertoire,Repertoire,Anchor,Infant Holy Infant Lowly,Repertoire study and performance piece: Infant Holy Infant Lowly.,Standard lead sheet performance of Infant Holy Infant Lowly.
+Repertoire,Repertoire,Anchor,It Came Upon The Midnight Clear,Repertoire study and performance piece: It Came Upon The Midnight Clear.,Standard lead sheet performance of It Came Upon The Midnight Clear.
+Repertoire,Repertoire,Anchor,It Is Well,Repertoire study and performance piece: It Is Well.,Standard lead sheet performance of It Is Well.
+Repertoire,Repertoire,Anchor,It Is Well With My Soul,Repertoire study and performance piece: It Is Well With My Soul.,Standard lead sheet performance of It Is Well With My Soul.
+Repertoire,Repertoire,Anchor,It'S Beginning To Look A Lot Like Christmas,Repertoire study and performance piece: It'S Beginning To Look A Lot Like Christmas.,Standard lead sheet performance of It'S Beginning To Look A Lot Like Christmas.
+Repertoire,Repertoire,Anchor,Jerusalem,Repertoire study and performance piece: Jerusalem.,Standard lead sheet performance of Jerusalem.
+Repertoire,Repertoire,Anchor,Jesus Paid It All,Repertoire study and performance piece: Jesus Paid It All.,Standard lead sheet performance of Jesus Paid It All.
+Repertoire,Repertoire,Anchor,Jesus Shall Reign (Psalm 72),Repertoire study and performance piece: Jesus Shall Reign (Psalm 72).,Standard lead sheet performance of Jesus Shall Reign (Psalm 72).
+Repertoire,Repertoire,Anchor,"Jesus, Keep Me Near The Cross","Repertoire study and performance piece: Jesus, Keep Me Near The Cross.","Standard lead sheet performance of Jesus, Keep Me Near The Cross."
+Repertoire,Repertoire,Anchor,"Jesus, What A Friend For Sinners","Repertoire study and performance piece: Jesus, What A Friend For Sinners.","Standard lead sheet performance of Jesus, What A Friend For Sinners."
+Repertoire,Repertoire,Anchor,Jingle Bell Rock,Repertoire study and performance piece: Jingle Bell Rock.,Standard lead sheet performance of Jingle Bell Rock.
+Repertoire,Repertoire,Anchor,Jingle Bells,Repertoire study and performance piece: Jingle Bells.,Standard lead sheet performance of Jingle Bells.
+Repertoire,Repertoire,Anchor,Jolly Old Saint Nicholas,Repertoire study and performance piece: Jolly Old Saint Nicholas.,Standard lead sheet performance of Jolly Old Saint Nicholas.
+Repertoire,Repertoire,Anchor,Joy To The World,Repertoire study and performance piece: Joy To The World.,Standard lead sheet performance of Joy To The World.
+Repertoire,Repertoire,Anchor,Joy To The World! The Lord Is Come,Repertoire study and performance piece: Joy To The World! The Lord Is Come.,Standard lead sheet performance of Joy To The World! The Lord Is Come.
+Repertoire,Repertoire,Anchor,Joy To To World,Repertoire study and performance piece: Joy To To World.,Standard lead sheet performance of Joy To To World.
+Repertoire,Repertoire,Anchor,Just Friends,Repertoire study and performance piece: Just Friends.,Standard lead sheet performance of Just Friends.
+Repertoire,Repertoire,Anchor,"LORD, You Have Searched My Life (Psalm 139)","Repertoire study and performance piece: LORD, You Have Searched My Life (Psalm 139).","Standard lead sheet performance of LORD, You Have Searched My Life (Psalm 139)."
+Repertoire,Repertoire,Anchor,Lady Bird,Repertoire study and performance piece: Lady Bird.,Standard lead sheet performance of Lady Bird.
+Repertoire,Repertoire,Anchor,Leaning On The Everlasting Arms,Repertoire study and performance piece: Leaning On The Everlasting Arms.,Standard lead sheet performance of Leaning On The Everlasting Arms.
+Repertoire,Repertoire,Anchor,Let All Mortal Flesh Keep Silence,Repertoire study and performance piece: Let All Mortal Flesh Keep Silence.,Standard lead sheet performance of Let All Mortal Flesh Keep Silence.
+Repertoire,Repertoire,Anchor,Let Israel Now Say In Thankfulness (Psalm 124),Repertoire study and performance piece: Let Israel Now Say In Thankfulness (Psalm 124).,Standard lead sheet performance of Let Israel Now Say In Thankfulness (Psalm 124).
+Repertoire,Repertoire,Anchor,Let It Snow! Let It Snow! Let It Snow!,Repertoire study and performance piece: Let It Snow! Let It Snow! Let It Snow!.,Standard lead sheet performance of Let It Snow! Let It Snow! Let It Snow!.
+Repertoire,Repertoire,Anchor,Lo How A Rose Eer Blooming,Repertoire study and performance piece: Lo How A Rose Eer Blooming.,Standard lead sheet performance of Lo How A Rose Eer Blooming.
+Repertoire,Repertoire,Anchor,Looking Unto Jesus,Repertoire study and performance piece: Looking Unto Jesus.,Standard lead sheet performance of Looking Unto Jesus.
+Repertoire,Repertoire,Anchor,"Lord, From The Depths I Call To You (Psalm 130)","Repertoire study and performance piece: Lord, From The Depths I Call To You (Psalm 130).","Standard lead sheet performance of Lord, From The Depths I Call To You (Psalm 130)."
+Repertoire,Repertoire,Anchor,Low In The Grave He Lay,Repertoire study and performance piece: Low In The Grave He Lay.,Standard lead sheet performance of Low In The Grave He Lay.
+Repertoire,Repertoire,Anchor,"Man Of Sorrows, What A Name","Repertoire study and performance piece: Man Of Sorrows, What A Name.","Standard lead sheet performance of Man Of Sorrows, What A Name."
+Repertoire,Repertoire,Anchor,MarkRapp Xmas Tunes,Repertoire study and performance piece: MarkRapp Xmas Tunes.,Standard lead sheet performance of MarkRapp Xmas Tunes.
+Repertoire,Repertoire,Anchor,Mele Kalikimaka,Repertoire study and performance piece: Mele Kalikimaka.,Standard lead sheet performance of Mele Kalikimaka.
+Repertoire,Repertoire,Anchor,Misty,Repertoire study and performance piece: Misty.,Standard lead sheet performance of Misty.
+Repertoire,Repertoire,Anchor,Moon River,Repertoire study and performance piece: Moon River.,Standard lead sheet performance of Moon River.
+Repertoire,Repertoire,Anchor,My Faith Has Found A Resting Place,Repertoire study and performance piece: My Faith Has Found A Resting Place.,Standard lead sheet performance of My Faith Has Found A Resting Place.
+Repertoire,Repertoire,Anchor,My Favorite Things,Repertoire study and performance piece: My Favorite Things.,Standard lead sheet performance of My Favorite Things.
+Repertoire,Repertoire,Anchor,My Foolish Heart(Solo),Repertoire study and performance piece: My Foolish Heart(Solo).,Standard lead sheet performance of My Foolish Heart(Solo).
+Repertoire,Repertoire,Anchor,"My Jesus, I Love Thee","Repertoire study and performance piece: My Jesus, I Love Thee.","Standard lead sheet performance of My Jesus, I Love Thee."
+Repertoire,Repertoire,Anchor,My Little Drum,Repertoire study and performance piece: My Little Drum.,Standard lead sheet performance of My Little Drum.
+Repertoire,Repertoire,Anchor,Nothing But The Blood Of Jesus,Repertoire study and performance piece: Nothing But The Blood Of Jesus.,Standard lead sheet performance of Nothing But The Blood Of Jesus.
+Repertoire,Repertoire,Anchor,O Christmas Tree,Repertoire study and performance piece: O Christmas Tree.,Standard lead sheet performance of O Christmas Tree.
+Repertoire,Repertoire,Anchor,"O Come, All Ye Faithful","Repertoire study and performance piece: O Come, All Ye Faithful.","Standard lead sheet performance of O Come, All Ye Faithful."
+Repertoire,Repertoire,Anchor,"O Come, All You Unfaithful","Repertoire study and performance piece: O Come, All You Unfaithful.","Standard lead sheet performance of O Come, All You Unfaithful."
+Repertoire,Repertoire,Anchor,"O Come, O Come Immanuel","Repertoire study and performance piece: O Come, O Come Immanuel.","Standard lead sheet performance of O Come, O Come Immanuel."
+Repertoire,Repertoire,Anchor,"O Come, O Come, Emmanuel","Repertoire study and performance piece: O Come, O Come, Emmanuel.","Standard lead sheet performance of O Come, O Come, Emmanuel."
+Repertoire,Repertoire,Anchor,O For A Thousand Tongues To Sing,Repertoire study and performance piece: O For A Thousand Tongues To Sing.,Standard lead sheet performance of O For A Thousand Tongues To Sing.
+Repertoire,Repertoire,Anchor,O Great God,Repertoire study and performance piece: O Great God.,Standard lead sheet performance of O Great God.
+Repertoire,Repertoire,Anchor,O Holy Night,Repertoire study and performance piece: O Holy Night.,Standard lead sheet performance of O Holy Night.
+Repertoire,Repertoire,Anchor,O Little Town Of Bethlehem,Repertoire study and performance piece: O Little Town Of Bethlehem.,Standard lead sheet performance of O Little Town Of Bethlehem.
+Repertoire,Repertoire,Anchor,O Sing A New Song To The LORD (Psalm 98),Repertoire study and performance piece: O Sing A New Song To The LORD (Psalm 98).,Standard lead sheet performance of O Sing A New Song To The LORD (Psalm 98).
+Repertoire,Repertoire,Anchor,O Tannenbaum,Repertoire study and performance piece: O Tannenbaum.,Standard lead sheet performance of O Tannenbaum.
+Repertoire,Repertoire,Anchor,O Worship The King,Repertoire study and performance piece: O Worship The King.,Standard lead sheet performance of O Worship The King.
+Repertoire,Repertoire,Anchor,"Oh God, Our Help In Ages Past","Repertoire study and performance piece: Oh God, Our Help In Ages Past.","Standard lead sheet performance of Oh God, Our Help In Ages Past."
+Repertoire,Repertoire,Anchor,"Oh The Deep, Deep Love","Repertoire study and performance piece: Oh The Deep, Deep Love.","Standard lead sheet performance of Oh The Deep, Deep Love."
+Repertoire,Repertoire,Anchor,Oh Worship The King,Repertoire study and performance piece: Oh Worship The King.,Standard lead sheet performance of Oh Worship The King.
+Repertoire,Repertoire,Anchor,On Jordan's Stormy Banks I Stand,Repertoire study and performance piece: On Jordan's Stormy Banks I Stand.,Standard lead sheet performance of On Jordan's Stormy Banks I Stand.
+Repertoire,Repertoire,Anchor,Once In Royal Davids City,Repertoire study and performance piece: Once In Royal Davids City.,Standard lead sheet performance of Once In Royal Davids City.
+Repertoire,Repertoire,Anchor,"Onward, Christian Soldiers","Repertoire study and performance piece: Onward, Christian Soldiers.","Standard lead sheet performance of Onward, Christian Soldiers."
+Repertoire,Repertoire,Anchor,"Pass Me Not, O Gentle Savior","Repertoire study and performance piece: Pass Me Not, O Gentle Savior.","Standard lead sheet performance of Pass Me Not, O Gentle Savior."
+Repertoire,Repertoire,Anchor,"Praise Him, Praise Him","Repertoire study and performance piece: Praise Him, Praise Him.","Standard lead sheet performance of Praise Him, Praise Him."
+Repertoire,Repertoire,Anchor,"Praise The Savior, Now And Ever","Repertoire study and performance piece: Praise The Savior, Now And Ever.","Standard lead sheet performance of Praise The Savior, Now And Ever."
+Repertoire,Repertoire,Anchor,"Praise To The Lord, The Almighty","Repertoire study and performance piece: Praise To The Lord, The Almighty.","Standard lead sheet performance of Praise To The Lord, The Almighty."
+Repertoire,Repertoire,Anchor,Psalm,Repertoire study and performance piece: Psalm.,Standard lead sheet performance of Psalm.
+Repertoire,Repertoire,Anchor,Rock Of Ages,Repertoire study and performance piece: Rock Of Ages.,Standard lead sheet performance of Rock Of Ages.
+Repertoire,Repertoire,Anchor,"Rock Of Ages, Cleft For Me","Repertoire study and performance piece: Rock Of Ages, Cleft For Me.","Standard lead sheet performance of Rock Of Ages, Cleft For Me."
+Repertoire,Repertoire,Anchor,Rudolf The Red Nosed Reindeer,Repertoire study and performance piece: Rudolf The Red Nosed Reindeer.,Standard lead sheet performance of Rudolf The Red Nosed Reindeer.
+Repertoire,Repertoire,Anchor,Savior+Like+A+Shepherd+Lead+Us 7x10,Repertoire study and performance piece: Savior+Like+A+Shepherd+Lead+Us 7x10.,Standard lead sheet performance of Savior+Like+A+Shepherd+Lead+Us 7x10.
+Repertoire,Repertoire,Anchor,"Savior, Like A Shepherd Lead Us","Repertoire study and performance piece: Savior, Like A Shepherd Lead Us.","Standard lead sheet performance of Savior, Like A Shepherd Lead Us."
+Repertoire,Repertoire,Anchor,September In The Rain,Repertoire study and performance piece: September In The Rain.,Standard lead sheet performance of September In The Rain.
+Repertoire,Repertoire,Anchor,Silent Night,Repertoire study and performance piece: Silent Night.,Standard lead sheet performance of Silent Night.
+Repertoire,Repertoire,Anchor,"Silent Night, Holy Night","Repertoire study and performance piece: Silent Night, Holy Night.","Standard lead sheet performance of Silent Night, Holy Night."
+Repertoire,Repertoire,Anchor,Silver Bells,Repertoire study and performance piece: Silver Bells.,Standard lead sheet performance of Silver Bells.
+Repertoire,Repertoire,Anchor,Skating,Repertoire study and performance piece: Skating.,Standard lead sheet performance of Skating.
+Repertoire,Repertoire,Anchor,"Speak, O Lord","Repertoire study and performance piece: Speak, O Lord.","Standard lead sheet performance of Speak, O Lord."
+Repertoire,Repertoire,Anchor,"Stand Up, Stand Up For Jesus","Repertoire study and performance piece: Stand Up, Stand Up For Jesus.","Standard lead sheet performance of Stand Up, Stand Up For Jesus."
+Repertoire,Repertoire,Anchor,Standing On The Promises,Repertoire study and performance piece: Standing On The Promises.,Standard lead sheet performance of Standing On The Promises.
+Repertoire,Repertoire,Anchor,"Stricken, Smitten, and Afflicted","Repertoire study and performance piece: Stricken, Smitten, and Afflicted.","Standard lead sheet performance of Stricken, Smitten, and Afflicted."
+Repertoire,Repertoire,Anchor,Sussex Carol,Repertoire study and performance piece: Sussex Carol.,Standard lead sheet performance of Sussex Carol.
+Repertoire,Repertoire,Anchor,"Take My Life, And Let It Be","Repertoire study and performance piece: Take My Life, And Let It Be.","Standard lead sheet performance of Take My Life, And Let It Be."
+Repertoire,Repertoire,Anchor,Tell Me The Story Of Jesus,Repertoire study and performance piece: Tell Me The Story Of Jesus.,Standard lead sheet performance of Tell Me The Story Of Jesus.
+Repertoire,Repertoire,Anchor,Thanksgiving Theme,Repertoire study and performance piece: Thanksgiving Theme.,Standard lead sheet performance of Thanksgiving Theme.
+Repertoire,Repertoire,Anchor,The Chipmunk Song,Repertoire study and performance piece: The Chipmunk Song.,Standard lead sheet performance of The Chipmunk Song.
+Repertoire,Repertoire,Anchor,The Christmas Song,Repertoire study and performance piece: The Christmas Song.,Standard lead sheet performance of The Christmas Song.
+Repertoire,Repertoire,Anchor,The Christmas Song (Chestnuts Roasting On An Open Fire),Repertoire study and performance piece: The Christmas Song (Chestnuts Roasting On An Open Fire).,Standard lead sheet performance of The Christmas Song (Chestnuts Roasting On An Open Fire).
+Repertoire,Repertoire,Anchor,The Church's One Foundation,Repertoire study and performance piece: The Church's One Foundation.,Standard lead sheet performance of The Church's One Foundation.
+Repertoire,Repertoire,Anchor,The First Noel,Repertoire study and performance piece: The First Noel.,Standard lead sheet performance of The First Noel.
+Repertoire,Repertoire,Anchor,The First Nowell,Repertoire study and performance piece: The First Nowell.,Standard lead sheet performance of The First Nowell.
+Repertoire,Repertoire,Anchor,The Great Pumpkin Waltz,Repertoire study and performance piece: The Great Pumpkin Waltz.,Standard lead sheet performance of The Great Pumpkin Waltz.
+Repertoire,Repertoire,Anchor,The Holly And The Ivy,Repertoire study and performance piece: The Holly And The Ivy.,Standard lead sheet performance of The Holly And The Ivy.
+Repertoire,Repertoire,Anchor,The LORD Forever Reigns On High (Psalm 9),Repertoire study and performance piece: The LORD Forever Reigns On High (Psalm 9).,Standard lead sheet performance of The LORD Forever Reigns On High (Psalm 9).
+Repertoire,Repertoire,Anchor,The Lord's My Shepherd (Psalm 23),Repertoire study and performance piece: The Lord's My Shepherd (Psalm 23).,Standard lead sheet performance of The Lord's My Shepherd (Psalm 23).
+Repertoire,Repertoire,Anchor,The Major Scale In 8 Ways,Repertoire study and performance piece: The Major Scale In 8 Ways.,Standard lead sheet performance of The Major Scale In 8 Ways.
+Repertoire,Repertoire,Anchor,The Most Wonderful Time Of The Year,Repertoire study and performance piece: The Most Wonderful Time Of The Year.,Standard lead sheet performance of The Most Wonderful Time Of The Year.
+Repertoire,Repertoire,Anchor,The Solid Rock,Repertoire study and performance piece: The Solid Rock.,Standard lead sheet performance of The Solid Rock.
+Repertoire,Repertoire,Anchor,The Son Of God Goes Forth To War,Repertoire study and performance piece: The Son Of God Goes Forth To War.,Standard lead sheet performance of The Son Of God Goes Forth To War.
+Repertoire,Repertoire,Anchor,There Is A Fountain Filled With Blood,Repertoire study and performance piece: There Is A Fountain Filled With Blood.,Standard lead sheet performance of There Is A Fountain Filled With Blood.
+Repertoire,Repertoire,Anchor,There Is Power In The Blood,Repertoire study and performance piece: There Is Power In The Blood.,Standard lead sheet performance of There Is Power In The Blood.
+Repertoire,Repertoire,Anchor,This Is My Father's World,Repertoire study and performance piece: This Is My Father's World.,Standard lead sheet performance of This Is My Father's World.
+Repertoire,Repertoire,Anchor,Tis So Sweet To Trust In Jesus,Repertoire study and performance piece: Tis So Sweet To Trust In Jesus.,Standard lead sheet performance of Tis So Sweet To Trust In Jesus.
+Repertoire,Repertoire,Anchor,To God Be The Glory,Repertoire study and performance piece: To God Be The Glory.,Standard lead sheet performance of To God Be The Glory.
+Repertoire,Repertoire,Anchor,To The Word (Isaiah 8),Repertoire study and performance piece: To The Word (Isaiah 8).,Standard lead sheet performance of To The Word (Isaiah 8).
+Repertoire,Repertoire,Anchor,Trust And Obey,Repertoire study and performance piece: Trust And Obey.,Standard lead sheet performance of Trust And Obey.
+Repertoire,Repertoire,Anchor,Turn Your Eyes Upon Jesus,Repertoire study and performance piece: Turn Your Eyes Upon Jesus.,Standard lead sheet performance of Turn Your Eyes Upon Jesus.
+Repertoire,Repertoire,Anchor,Up On The Housetop,Repertoire study and performance piece: Up On The Housetop.,Standard lead sheet performance of Up On The Housetop.
+Repertoire,Repertoire,Anchor,Victory In Jesus,Repertoire study and performance piece: Victory In Jesus.,Standard lead sheet performance of Victory In Jesus.
+Repertoire,Repertoire,Anchor,We Gather Together,Repertoire study and performance piece: We Gather Together.,Standard lead sheet performance of We Gather Together.
+Repertoire,Repertoire,Anchor,We Have Heard The Joyful Sound,Repertoire study and performance piece: We Have Heard The Joyful Sound.,Standard lead sheet performance of We Have Heard The Joyful Sound.
+Repertoire,Repertoire,Anchor,We Three Kings,Repertoire study and performance piece: We Three Kings.,Standard lead sheet performance of We Three Kings.
+Repertoire,Repertoire,Anchor,We Three Kings Of Orient Are,Repertoire study and performance piece: We Three Kings Of Orient Are.,Standard lead sheet performance of We Three Kings Of Orient Are.
+Repertoire,Repertoire,Anchor,We Will Feast In The House Of Zion,Repertoire study and performance piece: We Will Feast In The House Of Zion.,Standard lead sheet performance of We Will Feast In The House Of Zion.
+Repertoire,Repertoire,Anchor,We Wish You A Merry Christmas,Repertoire study and performance piece: We Wish You A Merry Christmas.,Standard lead sheet performance of We Wish You A Merry Christmas.
+Repertoire,Repertoire,Anchor,What A Friend We Have In Jesus,Repertoire study and performance piece: What A Friend We Have In Jesus.,Standard lead sheet performance of What A Friend We Have In Jesus.
+Repertoire,Repertoire,Anchor,What Child Is This?,Repertoire study and performance piece: What Child Is This?.,Standard lead sheet performance of What Child Is This?.
+Repertoire,Repertoire,Anchor,Whate'er My God Ordains Is Right,Repertoire study and performance piece: Whate'er My God Ordains Is Right.,Standard lead sheet performance of Whate'er My God Ordains Is Right.
+Repertoire,Repertoire,Anchor,When I Survey The Wondrous Cross,Repertoire study and performance piece: When I Survey The Wondrous Cross.,Standard lead sheet performance of When I Survey The Wondrous Cross.
+Repertoire,Repertoire,Anchor,When The Enemy Comes In,Repertoire study and performance piece: When The Enemy Comes In.,Standard lead sheet performance of When The Enemy Comes In.
+Repertoire,Repertoire,Anchor,When The Roll Is Called Up Yonder,Repertoire study and performance piece: When The Roll Is Called Up Yonder.,Standard lead sheet performance of When The Roll Is Called Up Yonder.
+Repertoire,Repertoire,Anchor,When We All Get To Heaven,Repertoire study and performance piece: When We All Get To Heaven.,Standard lead sheet performance of When We All Get To Heaven.
+Repertoire,Repertoire,Anchor,White Christmas,Repertoire study and performance piece: White Christmas.,Standard lead sheet performance of White Christmas.
+Repertoire,Repertoire,Anchor,Ye Servants Of God,Repertoire study and performance piece: Ye Servants Of God.,Standard lead sheet performance of Ye Servants Of God.
+Repertoire,Repertoire,Anchor,Yet Not I But Through Christ In Me,Repertoire study and performance piece: Yet Not I But Through Christ In Me.,Standard lead sheet performance of Yet Not I But Through Christ In Me.
+Repertoire,Repertoire,Anchor,Your Will Be Done,Repertoire study and performance piece: Your Will Be Done.,Standard lead sheet performance of Your Will Be Done.
+Repertoire,Tune Learning Steps,Exercise,Melody,"Playing just the single-note melody cleanly in the right hand with correct phrasing and rhythm, without left-hand accompaniment.",RH plays exact written melody single notes in strict time with a metronome.
+Repertoire,Tune Learning Steps,Exercise,Bass,Internalizing the harmonic foundation and root movement by playing single root notes in the left hand across the form without the melody.,LH plays single root notes on beat 1 (or steady downbeats) across the entire form.
+Repertoire,Tune Learning Steps,Exercise,Bass + Melody,Combining basic two-hand coordination: root bass notes on downbeats in the left hand with the single-note melody in the right hand.,LH plays single root notes on beat 1 while RH plays the clean melody.
+Repertoire,Tune Learning Steps,Exercise,Chord + Melody,Adding 3-note triads or shell voicings directly underneath the right-hand melody using the smoothest possible voice leading.,RH plays melody on top with smooth chord inversions underneath (minimal hand shifts across changes).
+Repertoire,Tune Learning Steps,Exercise,Bass + Chord + Melody,Core three-part solo piano foundation combining a left-hand root bass note on beat 1 with right-hand chord accompaniment and melody.,"LH plays single root bass note on beat 1, RH strikes chord comping and melody together."
+Repertoire,Tune Learning Steps,Exercise,Octave Chord + Melody,"Left-hand stride/oom-pah rhythmic drive: octave bass on beat 1, mid-range chord on beat 2, octave bass on beat 3, and chord on beat 4 under the melody.",LH: Octave root (beat 1) -> Chord (beat 2) -> Octave root (beat 3) -> Chord (beat 4) | RH: Melody.
+Repertoire,Tune Learning Steps,Exercise,Arpeggiated Spread Voicing + Melody,"Sweeping an open, wide-interval arpeggio across the chord in the left hand while the right hand carries the melody smoothly above.",LH rolls Root -> 5th -> 10th (or Root -> 5th -> 7th -> 9th) while RH plays the melody.
+Repertoire,Tune Learning Steps,Exercise,Bass in Two + Melody,"Stepping up rhythmic momentum with a half-note 'in-two' bass feel (root on beat 1, 5th or approach tone on beat 3) beneath the melody.","LH plays half notes on beats 1 and 3 (Root on 1, 5th on 3) while RH plays the melody."
+Repertoire,Tune Learning Steps,Exercise,Walking Bass + Melody,Developing full four-beat rhythmic independence by playing a continuous quarter-note walking bass line in the left hand beneath the melody.,LH plays 4-to-the-bar quarter-note walking bass (chord tones + chromatic approaches) while RH plays the melody.
+Repertoire,Tune Learning Steps,Exercise,Rootless Comping + Melody,"Mid-register left-hand harmonic comping using syncopated 3- or 4-note rootless voicings (3rd, 5th, 7th, 9th) while the right hand plays the melody freely.",LH comps rhythmic rootless voicings [3-5-7-9] in middle register while RH phrases the melody.
+Repertoire,Tune Learning Steps,Exercise,Full Arrangement,"Unified solo piano arrangement blending melody, inner chord harmony, and active bass motion into a complete performance.",Every key melody note is supported by cohesive inner chord voices and dynamic bass movement.
+Repertoire,Scale Practice,Exercise,Ascending Scale from Root,Playing an 8th-note scale run ascending from the root starting on beat 1 over tune form in strict time. (Source: Jeremy Siskind),Over Dm7 -> G7 -> Cmaj7: D-E-F-G-A-B-C-D | G-A-B-C-D-E-F-G | C-D-E-F-G-A-B-C
+Repertoire,Scale Practice,Exercise,Descending Scale from Root,Playing an 8th-note scale run descending from the 8th degree starting on beat 1 over tune form in strict time. (Source: Jeremy Siskind),Over Dm7 -> G7 -> Cmaj7: D5-C5-B4-A4-G4-F4-E4-D4 | G4-F4-E4-D4-C4-B3-A3-G3
+Repertoire,Scale Practice,Exercise,Scale Starting on the Third,Practicing ascending and descending scales starting on the 3rd of each chord through tune form to target chord tones. (Source: Jeremy Siskind),Over Cmaj7: E - F - G - A - B - C - D - E (3 - 4 - 5 - 6 - 7 - 8 - 2 - 3)
+Repertoire,Scale Practice,Exercise,Continuous Scale Exercise,"Stepping through continuous eighth notes within set pitch boundaries (e.g. C4 to C5), changing scales seamlessly over chord changes in time. (Source: Jeremy Siskind)","Ascend/descend continuously within C4–C5, adjusting accidentals on each new chord change"
+Repertoire,Scale Practice,Exercise,Ascending 3–5–7–9 Arpeggios,"Arpeggiating 3rd, 5th, 7th, and 9th of each chord in eighth notes through tune form (substituting root for 9th on half-diminished). (Source: Jeremy Siskind)",Over Dm7 -> G7 -> Cmaj7: F-A-C-E | B-D-F-A | E-G-B-D (3 - 5 - 7 - 9)
+Repertoire,Scale Practice,Exercise,Descending 9–7–5–3 Arpeggios,"Arpeggiating downward 9th, 7th, 5th, 3rd through tune form in time (substituting root for 9th on half-diminished). (Source: Jeremy Siskind)",Over Dm7 -> G7 -> Cmaj7: E-C-A-F | A-F-D-B | D-B-G-E (9 - 7 - 5 - 3)
+Repertoire,Scale Practice,Exercise,Arpeggios Above Guide Tone Line,Establishing a voice-led bass line using alternating 3rds and 7ths on bottom with arpeggios played above through the form. (Source: Jeremy Siskind),LH: F3 (3rd of Dm7) -> F3 (7th of G7) -> E3 (3rd of Cmaj7) / RH: 3-5-7-9 arpeggios
+Repertoire,Accompaniment Patterns,Exercise,Straight Bass (4/4),Steady root bass note on every quarter-note beat in the left hand (1-2-3-4) paired with right-hand chord stabs.,"LH plays C2 quarter notes on beats 1, 2, 3, 4 while RH plays chord rhythm."
+Repertoire,Accompaniment Patterns,Exercise,8va to 7th Bass,Low octave root jump dropping to the dominant 7th tone on beat 4 to lead smoothly into target chord.,Over C7 -> F: LH plays C2 (beat 1) -> C3 (beat 2) -> Bb2 (beat 3-4)
+Repertoire,Accompaniment Patterns,Exercise,Broken 10th Bass,Wide-interval left-hand stretch rolling from root to the tenth interval.,LH: C2 -> G2 -> E3
+Repertoire,Accompaniment Patterns,Exercise,Kick-back Bass,Syncopated off-beat bass push anticipating the upcoming measure.,LH: C2 (beat 1) ... G2 (and of beat 2)
+Repertoire,Accompaniment Patterns,Exercise,Reverse Bass,Descending bass pattern moving downward from octave/fifth back to root.,LH: C3 -> G2 -> E2 -> C2
+Repertoire,Accompaniment Patterns,Exercise,Rocking Bass,Alternating back and forth between low root and upper octave/fifth.,LH: C2 - C3 - C2 - C3
+Repertoire,Accompaniment Patterns,Exercise,Ballad Bass,"Lush, smooth quarter-note bass motion with gentle scalar step-wise connects.",LH: C2 - E2 - F2 - G2
+Repertoire,Accompaniment Patterns,Exercise,Boogie Bass,Driving eight-to-the-bar boogie-woogie bassline pattern.,LH: C2-E2-G2-A2-Bb2-A2-G2-E2
+Repertoire,Accompaniment Patterns,Exercise,Straight Bass (3/4),Standard 3/4 time root bass on beat 1 followed by chords/fifths on 2 and 3.,"LH: C2 (beat 1) / [E3-G3] (beats 2, 3)"
+Repertoire,Accompaniment Patterns,Exercise,Omitted Downbeat Bass (3/4),Waltz pattern resting or omitting the downbeat for syncopated lift.,"LH: Rest (beat 1) -> [E3-G3] (beats 2, 3)"
+Repertoire,Accompaniment Patterns,Exercise,Inverted Bass (3/4),3/4 time bassline starting on the chord 3rd or 5th inversion.,"LH: E2 (beat 1) / [G3-C4] (beats 2, 3)"
+Repertoire,Accompaniment Patterns,Exercise,Arpeggio Bass (3/4),Rolling 3/4 triple-meter arpeggio ascending smoothly across beats.,LH: C2 -> G2 -> E3
+Repertoire,Accompaniment Patterns,Exercise,Viennese Waltz Bass (3/4),Viennese waltz pattern with slight anticipation/emphasis on beat 2.,LH: C2 (beat 1) -> [E3-G3] (beat 2 anticipated)
+Repertoire,Accompaniment Patterns,Exercise,8va to 7th Bass (3/4),3/4 time octave leap dropping to flat-7th on beat 3.,LH: C2 (beat 1) -> C3 (beat 2) -> Bb2 (beat 3)
+Repertoire,Accompaniment Patterns,Exercise,Rhumba Bass,"Syncopated Latin rhumba bass rhythm (dotted quarter, eighth, half note).",LH: C2 (1) ... G2 (and of 2) ... C2 (3)
+Repertoire,Accompaniment Patterns,Exercise,Tango Bass,"Dotted rhythm tango bass pattern (dotted quarter, eighth, two quarters).",LH: C2 (1) .. G2 (and of 2) C3 (3) G2 (4)
+Repertoire,Accompaniment Patterns,Exercise,Bolero Bass,Romantic Latin bolero bass figure featuring triplet subdivision on beat 1.,LH: C2 (1-a-&) G2 (2) C3 (3) G2 (4)
+Repertoire,Accompaniment Patterns,Exercise,Series of Tenths,Legato series of wide 10th intervals moving stepwise in left hand.,LH: (C2+E3) - (D2+F3) - (E2+G3)
+Repertoire,Accompaniment Patterns,Exercise,Walking Bass Line,Stepwise 4-to-the-bar walking bassline outlining chord tones and chromatic approaches.,LH: C2 - E2 - F2 - F#2 - G2
+Repertoire,Accompaniment Patterns,Exercise,Alternating Root-Fifth Bass,"Classic country, ragtime, and stride alternating bass root and fifth.",LH: C2 (beat 1) -> G1 (beat 3)
+Repertoire,Accompaniment Patterns,Exercise,Pedal Point Bass,Sustained or repeating single bass note anchoring shifting upper chords.,LH: C2 (held continuously)
+Repertoire,Accompaniment Patterns,Exercise,Octave Pulse Bass,Pulsing octave bass movement providing a steady rhythmic drive.,LH: (C1+C2) - (C1+C2) - (C1+C2) - (C1+C2)
+Repertoire,Break Patterns,Exercise,Break Pattern #1 (One-Beat Anticipation),One-beat quarter-note break anticipating the target chord tone an eighth note early.,RH: G4 -> C5 (anticipated on 'and' of 4)
+Repertoire,Break Patterns,Exercise,Break Pattern #2 (One-Beat Flam),Grace-note flam attack striking a neighbor tone immediately before the target note.,RH: D#4 (grace) -> E4
+Repertoire,Break Patterns,Exercise,Break Pattern #3 (One-Beat Fork),Splitting a single beat melody note into a 2-note upper/lower interval fork.,RH: [E4-G4] split attack
+Repertoire,Break Patterns,Exercise,Break Pattern #4 (One-Beat Broken Fork),Arpeggiating the interval fork sequentially across sixteenth notes.,RH: E4 -> G4 (broken)
+Repertoire,Break Patterns,Exercise,Break Pattern #5 (One-Beat Arpeggio),Quick 4-note sixteenth-note arpeggio roll filling a single quarter note beat.,RH: C4-E4-G4-C5 (16ths)
+Repertoire,Break Patterns,Exercise,Break Pattern #6 (Two-Beat Broken Arpeggio),Two-beat half-note fill rolling an arpeggio up and down through chord tones.,RH: C4-E4-G4-C5-G4-E4 (eighths)
+Repertoire,Break Patterns,Exercise,Break Pattern #7 (Two-Beat Butterfly),Symmetrical upper and lower neighbor-note wing pattern fluttering around target tone.,RH: C5-D5-C5-B4-C5
+Repertoire,Break Patterns,Exercise,Break Pattern #8 (Two-Beat Stalk),Ascending scalar octave climb anchoring onto the top lead pitch.,RH: G4-A4-B4-C5
+Repertoire,Break Patterns,Exercise,Break Pattern #9 (Two-Beat Turnaround Loop),Diatonic turnaround loop circling target chord degree over two beats.,RH: B4-C5-D5-C5
+Repertoire,Break Patterns,Exercise,Break Pattern #10 (Two-Beat Chromatic Slide),Half-step chromatic slide landing smoothly on the third or fifth.,RH: D4-D#4-E4-G4
+Repertoire,Break Patterns,Exercise,Break Pattern #11 (Two-Beat Triad Cascade),Descending triad inversion cascade across two half-note beats.,RH: G5-E5-C5 -> E5-C5-G4
+Repertoire,Break Patterns,Exercise,Break Pattern #12 (Two-Beat Double-Third Wave),Parallel double-third scalar wave fill over two beats.,RH: (E4+G4) - (F4+A4) - (G4+Bb4)
+Repertoire,Break Patterns,Exercise,Break Pattern #13 (Two-Beat Octave Leap),Octave leap fill striking root note in lower and upper register.,RH: C4 -> C5 -> G4 -> E4
+Repertoire,Break Patterns,Exercise,Break Pattern #14 (Two-Beat Neighbor-Tone Ripple),Alternating upper and lower neighbor notes rippling into resolution.,RH: C5-D5-C5-Bb4-A4-G4
+Repertoire,Break Patterns,Exercise,Break Pattern #15 (Two-Beat Syncopated Push),Syncopated off-beat rhythmic chord fill over beats 3 and 4.,RH: [E4-G4] on 'and' of 3
+Repertoire,Break Patterns,Exercise,Break Pattern #16 (Two-Beat Pentatonic Run),Rapid 5-note pentatonic run filling a 2-beat space before the resolution.,RH: C5-A4-G4-E4-C4
+Repertoire,Break Patterns,Exercise,Break Pattern #17 (Two-Beat Scalar Drop),"Descending scalar run stepping down through 5th, 4th, 3rd, 2nd to root.",RH: G4-F4-E4-D4-C4
+Repertoire,Break Patterns,Exercise,Break Pattern #18 (Two-Beat Scale Pivot),Pivoting around the dominant note while stepping down diatonic scale degrees.,RH: G4-F4-G4-E4-G4-D4
+Repertoire,Break Patterns,Exercise,Break Pattern #19 (Two-Beat Blue Note Slide),Flatted 3rd to major 3rd blue note slide fill.,RH: Eb4 -> E4 -> G4 -> C5
+Repertoire,Break Patterns,Exercise,Break Pattern #20 (Two-Beat Grace Roll),Double grace-note roll landing on the chord fifth.,RH: (D4-D#4) -> E4 -> G4
+Repertoire,Break Patterns,Exercise,Break Pattern #21 (Two-Beat Suspended Turn),4-to-3 suspension turn resolving over two beats.,RH: F4 -> E4 -> D4 -> C4
+Repertoire,Break Patterns,Exercise,Break Pattern #22 (Two-Beat Enclosure),Diatonic upper and chromatic lower enclosure surrounding the chord tone.,RH: D5-B4-C5
+Repertoire,Break Patterns,Exercise,Break Pattern #23 (Three-Beat Dotted Fill #1),Dotted half-note 3-beat fill arpeggiating up to high octave.,RH: C4-E4-G4-C5-E5-G5
+Repertoire,Break Patterns,Exercise,Break Pattern #24 (Three-Beat Dotted Fill #2),3-beat waltz measure fill with syncopated top melody accent.,RH: C4 (1) -> [E4-G4] (2) -> C5 (3)
+Repertoire,Break Patterns,Exercise,Break Pattern #25 (Three-Beat Dotted Fill #3),3-beat scalar turn ascending through 6th and 7th to octave.,RH: G4-A4-B4-C5-D5-E5
+Repertoire,Break Patterns,Exercise,Break Pattern #26 (Three-Beat Dotted Fill #4),3-beat broken triad roll descending into lower register.,RH: G5-E5-C5-G4-E4-C4
+Repertoire,Break Patterns,Exercise,Break Pattern #27 (Three-Beat Dotted Fill #5),3-beat chromatic turnaround loop cycling through 4th and 5th.,RH: F4-F#4-G4-G#4-A4-B4
+Repertoire,Break Patterns,Exercise,Break Pattern #28 (Three-Beat Dotted Fill #6),3-beat double-sixth parallel descent.,RH: (E5+C6) - (D5+B5) - (C5+A5)
+Repertoire,Break Patterns,Exercise,Break Pattern #29 (Three-Beat Dotted Fill #7),3-beat octave echo fill repeating top lead note in lower octave.,RH: C5 -> C4 -> G4 -> E4 -> C4
+Repertoire,Break Patterns,Exercise,Break Pattern #30 (Three-Beat Dotted Fill #8),3-beat blues scale flourish over 3/4 meter.,RH: C5-Eb5-E5-G5-A5-C6
+Repertoire,Break Patterns,Exercise,Break Pattern #31 (Four-Beat Combined Break #1),Full 4-beat measure break combining 1-beat anticipation and 3-beat arpeggio roll.,RH: C4-E4-G4-C5-E5-G5-C6-G5
+Repertoire,Break Patterns,Exercise,Break Pattern #32 (Four-Beat Combined Break #2),Full measure 4-beat chromatic enclosure and pentatonic cascade.,RH: D5-B4-C5-A4-G4-E4-D4-C4
+Repertoire,Break Patterns,Exercise,Break Pattern #33 (Four-Beat Combined Break #3),Full 4-beat octave double-third wave spanning 2 octaves.,RH: (C4+E4) - (E4+G4) - (G4+C5) - (C5+E5)
+Repertoire,Break Patterns,Exercise,Break Pattern #34 (Four-Beat Combined Break #4),Full 4-beat walking right-hand counter-melody break.,RH: C5-B4-A4-G4-F4-E4-D4-C4
+Repertoire,Break Patterns,Exercise,Break Pattern #35 (Four-Beat Combined Break #5),Full 4-beat syncopated block-chord fill with blue note grace approaches.,RH: Eb4/E4 -> [G4-C5-E5] off-beat hits
+Repertoire,Break Patterns,Exercise,Break Pattern #36 (Four-Beat Combined Break #6),Full measure 4-beat grand turnaround fill resolving into next chord section.,RH: G4-A4-Bb4-B4-C5-D5-Eb5-E5
+Improvisation,Chord Progressions,Anchor,C - F - C - G,"Gentle, breathing acoustic pattern common in peaceful folk and worship-style ballads (I - IV - I - V).",Standard form execution: C - F - C - G
+Improvisation,Chord Progressions,Anchor,C - G - Am - F,Essential modern folk and indie pop anthem progression (I - V - vi - IV).,Standard form execution: C - G - Am - F
+Improvisation,Chord Progressions,Anchor,Am - F - C - G,Melancholic yet uplifting acoustic loop common in modern folk (vi - IV - I - V).,Standard form execution: Am - F - C - G
+Improvisation,Chord Progressions,Anchor,C - Am - F - G,Gentle 3/4 time acoustic fingerpicking progression (I - vi - IV - V).,Standard form execution: C - Am - F - G
+Improvisation,Chord Progressions,Anchor,C - Em - F - G,"Warm, reflective folk ballad movement moving through the mediant (I - iii - IV - V).",Standard form execution: C - Em - F - G
+Improvisation,Chord Progressions,Anchor,Am - G - C - F,Indie-folk modal minor ostinato driving rhythmic acoustic fingerpicking. (Source: The Oh Hellos - Soldier Poet King),Standard form execution: Am - G - C - F
+Improvisation,Chord Progressions,Anchor,Am - G - F - E7,Traditional and modern indie-folk minor descending line (vi - V - IV - III).,Standard form execution: Am - G - F - E7
+Improvisation,Chord Progressions,Anchor,Am - D - G - Am,Driving rhythmic folk progression with minor Dorian modal flavor (i - IV - bVII - i).,Standard form execution: Am - D - G - Am
+Improvisation,Chord Progressions,Anchor,C - C/B - C/A - C/F,Static upper harmony with descending scalar acoustic bassline (I - I/B - I/A - I/F).,Standard form execution: C - C/B - C/A - C/F
+Improvisation,Chord Progressions,Anchor,Cm - Ab - Eb - Bb,Minor/flat-key progression.,Standard form execution: Cm - Ab - Eb - Bb
+Improvisation,Chord Progressions,Anchor,Cmaj7 - Fmaj7,Diatonic major IV movement.,Standard form execution: Cmaj7 - Fmaj7
+Improvisation,Chord Progressions,Anchor,Cm7 - Fm7,Minor modal progression from exercise set.,Standard form execution: Cm7 - Fm7
+Improvisation,Chord Progressions,Anchor,C - C/B - Am7 - Fmaj7,"Calm, lush open-voiced acoustic fingerpicking progression with moving bass notes. (Source: The Paper Kites)",Standard form execution: C - C/B - Am7 - Fmaj7
+Improvisation,Chord Progressions,Anchor,Dm7 - G7 - Cmaj7,Standard ii-V-I cadence in major.,Standard form execution: Dm7 - G7 - Cmaj7
+Improvisation,Chord Progressions,Anchor,Cmaj7 - Am7 - Dm7 - G7,Core major jazz turnaround progression for voicing and soloing practice.,Standard form execution: Cmaj7 - Am7 - Dm7 - G7
+Improvisation,Chord Progressions,Anchor,Am7 - Dm7 - G7 - Cmaj7,Extended major cadence progression.,Standard form execution: Am7 - Dm7 - G7 - Cmaj7
+Improvisation,Chord Progressions,Anchor,Fmaj7 - Em7 - Am7 - Dm7,Jazzy & modal smooth scalar progression.,Standard form execution: Fmaj7 - Em7 - Am7 - Dm7
+Improvisation,Chord Progressions,Anchor,G - F7 - Bb7 - D7,Secondary dominant blues movement.,Standard form execution: G - F7 - Bb7 - D7
+Improvisation,Chord Progressions,Anchor,D7 - F#m7 - Am7b5,Lo-fi progression in Am.,Standard form execution: D7 - F#m7 - Am7b5
+Improvisation,Chord Progressions,Anchor,Dm7(add11) - Em7(add11) - Fmaj7,Contemporary scalar movement with added 11ths.,Standard form execution: Dm7(add11) - Em7(add11) - Fmaj7
+Improvisation,Chord Progressions,Anchor,Am9 - Dm9 - G7sus2 - Cmaj9,Extended jazz turnaround in C major.,Standard form execution: Am9 - Dm9 - G7sus2 - Cmaj9
+Improvisation,Chord Progressions,Anchor,C9 - Am9 - F9,Lo-fi progression in C.,Standard form execution: C9 - Am9 - F9
+Improvisation,Chord Progressions,Anchor,Cmaj7 - Fmaj7 - G7alt - Am7,Complex major progression with altered dominant.,Standard form execution: Cmaj7 - Fmaj7 - G7alt - Am7
+Improvisation,Chord Progressions,Anchor,Cmaj7 - C#dim7 - Dm7 - G7alt,Altered dominant turnaround.,Standard form execution: Cmaj7 - C#dim7 - Dm7 - G7alt
+Improvisation,Chord Progressions,Anchor,Cmaj7 - C#dim7 - Dm7 - D#dim7,Chromatic passing diminished chord progression.,Standard form execution: Cmaj7 - C#dim7 - Dm7 - D#dim7
+Improvisation,Chord Progressions,Anchor,Am - Dm9 - Em7 - A#dim,Minor modal chord progression with diminished passing tone.,Standard form execution: Am - Dm9 - Em7 - A#dim
+Improvisation,Chord Progressions,Anchor,Bb7 - Bb7/D - Eb7 - Eb9(#9),Blues/dominant movement with altered extensions.,Standard form execution: Bb7 - Bb7/D - Eb7 - Eb9(#9)
+Improvisation,Chord Progressions,Anchor,Am11 - D7 - F7 - C7,Lo-fi progression in Gm.,Standard form execution: Am11 - D7 - F7 - C7
+Improvisation,Chord Progressions,Anchor,Em9 - Bm9 - Dm9 - Am9,Lo-fi progression moving Bm to Am.,Standard form execution: Em9 - Bm9 - Dm9 - Am9
+Improvisation,Chord Progressions,Anchor,Dm11 - Ebmin11,Chromatic & Neo-Soul parallel sliding Minor-11 voicing movement.,Standard form execution: Dm11 - Ebmin11
+Improvisation,Chord Progressions,Anchor,Cm11 - Bm11 - Bbmin11 - Amin11,Parallel descending Minor-11 motion.,Standard form execution: Cm11 - Bm11 - Bbmin11 - Amin11
+Improvisation,Chord Progressions,Anchor,Cm7 - Bmaj7 - Bbmin7 - Amaj7,Descending chromatic major/Minor chord sequence.,Standard form execution: Cm7 - Bmaj7 - Bbmin7 - Amaj7
+Improvisation,Chord Progressions,Anchor,Fmaj7 - E7 - Ebmaj7 - D7,Descending dominant/major progression.,Standard form execution: Fmaj7 - E7 - Ebmaj7 - D7
+Improvisation,Chord Progressions,Anchor,Fm9 - Eb9 - Fm11 - C7b9,Lo-fi progression in Eb.,Standard form execution: Fm9 - Eb9 - Fm11 - C7b9
+Improvisation,Chord Progressions,Anchor,Cm9 - Cm11 - Bb9 - D7b9,Lo-fi progression in Bb.,Standard form execution: Cm9 - Cm11 - Bb9 - D7b9
+Improvisation,Chord Progressions,Anchor,Fm9 - Bb9sus4 - Bb/C - C7b9,Lo-fi progression in Cm.,Standard form execution: Fm9 - Bb9sus4 - Bb/C - C7b9
+Improvisation,Chord Progressions,Anchor,Em11 - A13 - D9 - D#dim7,Lo-fi progression in D.,Standard form execution: Em11 - A13 - D9 - D#dim7
+Improvisation,Chord Progressions,Anchor,C6/9 - C6/9 - C6/9 - Bb9 - C9#11,Lo-fi progression in Bb.,Standard form execution: C6/9 - C6/9 - C6/9 - Bb9 - C9#11
+Improvisation,Chord Progressions,Anchor,Cm9 - Dbmaj9 - F9 - Bmaj9,Lofi and cinematic chord sequence.,Standard form execution: Cm9 - Dbmaj9 - F9 - Bmaj9
+Improvisation,Chord Progressions,Anchor,C9 - B7aug - Em7 - Dm7 - G13,Lo-fi chill beats progression in Em.,Standard form execution: C9 - B7aug - Em7 - Dm7 - G13
+Improvisation,Chord Progressions,Anchor,Bbmaj7 - A7aug - Dm11 - Cm9 - F7add2,Expressive ballad chord sequence with augmented passing dominant and ii-V turnaround.,Standard form execution: Bbmaj7 - A7aug - Dm11 - Cm9 - F7add2
+Improvisation,Chord Progressions,Anchor,Fmaj7 - Ab7 - Gm7add2 - C7b9 - F#7,Coltrane/tritone substituted turnaround flow with alternate F#7 tritone resolution.,Standard form execution: Fmaj7 - Ab7 - Gm7add2 - C7b9 - F#7
+Improvisation,Chord Progressions,Anchor,Dm7 - Abdim7 - Em7 - Bbdim7/A,Advanced passing diminished chord sequence.,Standard form execution: Dm7 - Abdim7 - Em7 - Bbdim7/A
+Improvisation,Chord Progressions,Anchor,Cmaj7/B7 - B - Em - G7,Chromatic voice-leading progression.,Standard form execution: Cmaj7/B7 - B - Em - G7
+Improvisation,Chord Progressions,Anchor,Dm7 - C/E - Dm9 - Ab-6 - Am11/Bb7sus - A7,Complex contemporary reharmonization flow.,Standard form execution: Dm7 - C/E - Dm9 - Ab-6 - Am11/Bb7sus - A7
+Improvisation,Voicing,Exercise,Bass Note,Playing a single root or bass note in the left hand to anchor the harmony.,LH: C2 (Root in bass)
+Improvisation,Voicing,Exercise,Shell,"Essential 2- or 3-note guide-tone voicing (Root + 3rd + 7th, or 3rd + 7th) outlining chord quality cleanly.",LH: [C2 - E3 - Bb3] or [E3 - Bb3] over C7
+Improvisation,Voicing,Exercise,Octave Shell Voicing (1-5-1 / 3-6-3),"Wide, open guitar-style two- or three-note octave shell shapes in the right hand for spacious, airy acoustic color without mid-range clutter.",RH plays 1-5-1 [C4-G4-C5] or 3-6-3 [E4-A4-E5] octave shell shapes across changes
+Improvisation,Voicing,Exercise,Top-Note Melodic Voicing,"Voicing chords so a chosen scale degree (1, 2, 3, or 5) remains anchored as the top melody note while underlying chords shift.",Keep E4 (3rd of C) on top while shifting harmony underneath: C -> G/B -> Am7 -> Fmaj7
+Improvisation,Voicing,Exercise,Hymnal Style (SATB Four-Part),"Traditional four-part vocal/hymnal voicing divided cleanly between hands (Bass + Tenor in LH, Alto + Soprano melody in RH) prioritizing smooth, stepwise voice leading and rich consonant doubling.","LH: [C2 + G3] (Bass/Tenor) | RH: [E4 + C5] (Alto/Soprano), moving stepwise to G7: LH [B1 + G3] | RH [D4 + B4]"
+Improvisation,Voicing,Exercise,Spread Voicings,"Open, wide-interval grips spanning across both hands (e.g., Root + 5th or Root + 7th in LH, 3rd + 9th/13th in RH) for full, orchestral resonance.",LH: [C2 + G2] (or [C2 + B2]) / RH: [E3 + A3 + D4]
+Improvisation,Voicing,Exercise,Bass + Extended Triad (7th),Combining a low root bass note in the left hand with a complete 7th or 9th chord structure in the right hand.,LH: C2 / RH: [E3 - G3 - B3 - D4]
+Improvisation,Voicing,Exercise,Root + Shell + Pretty,"Layered voicing stacking the root in the bass, guide-tone shell (3rd & 7th) in the middle, and color extensions (9th, 11th, 13th) on top without upper-structure triads.",LH: [C2 + Bb2] / RH: [E3 + A3 + D4] (C13 voicing)
+Improvisation,Voicing,Exercise,Rootless A & B Voicings,Standard 4-note jazz piano voicings omitting the root—Type A starting on the 3rd (3-5-7-9) and Type B starting on the 7th (7-9-3-5) for seamless voice leading.,Dm9 (Type A): [F3-A3-C4-E4] -> G13 (Type B): [F3-A3-B3-E4] -> Cmaj9 (Type A): [E3-G3-B3-D4]
+Improvisation,Voicing,Exercise,Drop 2 Voicings,"Taking a close-position 4-note chord and dropping the second-highest note down an octave into the left hand for open, guitar-like solo piano spacing.","Close Cmaj7 [E4-G4-B4-C5] -> Drop 2: LH plays B3, RH plays [E4-G4-C5]"
+Improvisation,Voicing,Exercise,Fourth / Quartal Voicings,"Stacking intervals of perfect and augmented fourths rather than thirds for a modern, open modal sound.",Over Dm7: LH [D2 + A2] / RH [G3 + C4 + F4]
+Improvisation,Voicing,Exercise,So What,Iconic five-note modal voicing built from three stacked perfect fourths with a major third on top.,LH: [D3 + G3 + C4] / RH: [E4 + A4] (Dm11 voicing)
+Improvisation,Voicing,Exercise,Upper Structure Triads,Layering a major or minor triad in the upper right hand over a lower tritone/shell foundation to voice altered and extended dominants.,"C13(69) = C7 + A
+C7(#9) = C7 + Eb
+C13(#11) = C7 + D
+C7(#11/b9) = C7 + Ab
+C7(13/b9) = C7 + Gb
+Cmaj13(#11) = Cmaj7 + D
+Cmaj9 = Cmaj7 + G
+Cm11 = Cm + Bb
+Cm(maj9) = Cm + G
+G7 (Gil Evans Style) = G7 + B
+Emaj7 (Jacob Collier Style) = Emaj7 + C#
+Cm (Stinger Chord) = Cm + D"
+Improvisation,Voicing,Exercise,Locked Hands,Parallel 4-note closed block chords in the right hand with the melody doubled an octave below in the left hand (George Shearing style).,LH: C4 (melody doubled) / RH: [E4 - G4 - A4 - C5] moving in parallel block motion
+Improvisation,Voicing,Exercise,Walking Bass + Rootless,Left hand plays a continuous 4-to-the-bar quarter-note walking bassline while the right hand comps syncopated rootless voicings.,LH: C2 - E2 - G2 - A2 / RH: [E3 - G3 - B3 - D4] on off-beats
+Improvisation,Soloing,Exercise,Space & Silence,Using intentional rests and breathing room between short phrases so musical ideas sound vocal and structured rather than nonstop running notes.,"Play a 2-bar melodic phrase, rest for 2 bars, then answer with a contrasting phrase."
+Improvisation,Soloing,Exercise,Rhythmic Motif & Syncopation,"Creating interest using simple 1- or 2-note rhythms—anticipating the beat, playing off-beat eighth notes, and varying note durations.","Repeat a syncopated rhythm (rest on 1, hit 'and' of 1 and beat 3) using only 2–3 chord tones."
+Improvisation,Soloing,Exercise,Chord-Tone Soloing (1-3-5-7),"Building lines strictly out of the chord tones (Root, 3rd, 5th, 7th) of each passing chord so the harmony is audible even without accompaniment.",Over Dm7 -> G7 -> Cmaj7: outline D-F-A-C -> B-D-F-G -> E-G-B-D
+Improvisation,Soloing,Exercise,Guide-Tone Targeting (3rds & 7ths),Aiming phrases to land specifically on the 3rd or 7th of each new chord on beat 1 or beat 3 to highlight smooth voice-leading resolutions.,Over Dm7 - G7 - Cmaj7: resolve C4 (7th of Dm7) down a half-step to B3 (3rd of G7) on beat 1.
+Improvisation,Soloing,Exercise,Motivic Development,"Taking a short 3- to 5-note melodic cell and repeating, sequencing, inverting, or rhythmically altering it across chord changes.","Play motif [C-D-E-G] over Cmaj7, then transpose/sequence [D-E-F-A] over Dm7."
+Improvisation,Soloing,Exercise,Call and Response,Structuring solos as a musical conversation: playing an open-ended 'question' phrase (ending on a tension/non-root) followed by a resolving 'answer' phrase.,Bars 1–2: Question ending on 9th (D5) | Bars 3–4: Answer resolving down to 3rd (E4).
+Improvisation,Soloing,Exercise,Approach Notes (Diatonic & Chromatic),Approaching chord tones from a scale step above or a half-step below to add forward jazz momentum to simple melodies.,To target G4 on Cmaj7: play F#4 -> G4 (chromatic below) or A4 -> G4 (diatonic above).
+Improvisation,Soloing,Exercise,Enclosures,Surrounding a target chord tone with both upper and lower neighbor notes (diatonic or chromatic) right before landing on the target.,To target E4: play F4 (upper) -> D#4 (lower) -> E4 (target)
+Improvisation,Soloing,Exercise,Digital Patterns (1-2-3-5 Cells),"Weaving classic four-note numeric cells (such as 1-2-3-5, 3-5-6-8, or 5-3-2-1) across chord changes for crisp bebop and modern phrasing.",Over Dm7: D-E-F-A -> over G7: G-A-B-D -> over Cmaj7: C-D-E-G
+Improvisation,Soloing,Exercise,Bebop Passing Tones,Inserting chromatic passing tones (such as the natural 7th on dominant chords or #5 on major chords) so chord tones always fall on downbeats.,"Over G7: descend G5 - F5 - E5 - D5 - C5 - B4 - A4 - G4 (putting 7th, 5th, 3rd, root on beats 1-2-3-4)."
+Improvisation,Soloing,Exercise,Pentatonic Superimposition,"Playing major or minor pentatonic scales built on upper degrees (such as the 5th, 2nd, or b6th) to highlight lush 9th, 11th, and 13th extensions.","Play G Major Pentatonic (G-A-B-D-E) over Cmaj7 to bring out 5th, 6th, 7th, 9th, and 3rd."
+Improvisation,Soloing,Exercise,Double-Time & Rhythmic Density Shifts,Shifting smoothly from quarter/eighth-note phrasing into brief bursts of sixteenth-note double-time lines over static chords or ii-V turnarounds.,"Play sparse eighth notes in bar 1, burst into a 16th-note scalar/arpeggio run in bar 2, and resolve cleanly on beat 1 of bar 3."
+Improvisation,Soloing,Exercise,Altered & Diminished Tension Over V7,Applying the Altered scale (7th mode of melodic minor) or Half-Whole Diminished scale over dominant chords to create sharp b9/#9/#11/b13 tension before resolving.,Over G7alt -> Cmaj7: play Ab melodic minor (G-Ab-Bb-B-Db-Eb-F) resolving to E4 on Cmaj7.
+Improvisation,Soloing,Exercise,Side-Slipping (Outside Playing),Deliberately shifting a melodic motif or pentatonic line up or down a half-step 'outside' the key for a measure before snapping back inside.,Over Cmaj7: play C Major Pentatonic -> shift up to Db Major Pentatonic -> resolve back into C Major Pentatonic.
+Improvisation,Reharmonization,Exercise,ii7 Addition,Preceding any target dominant V7 chord with its relative minor ii7 chord to create forward harmonic motion.,"Instead of 4 beats of G7, play 2 beats of Dm7 -> 2 beats of G7"
+Improvisation,Reharmonization,Exercise,Relative Minor Exchange,Replacing major chords with their relative Minor or vice versa.,Am7 instead of Cmaj7
+Improvisation,Reharmonization,Exercise,Deceptive Cadence,Resolving dominant chord to submediant instead of tonic.,G7 -> Am7
+Improvisation,Reharmonization,Exercise,Plagal Cadence Variant,Resolving Minor iv to major I for nostalgic closure.,Fm6 -> Cmaj7
+Improvisation,Reharmonization,Exercise,7sus4 Substitution,Replacing standard dominant 7ths with open 7sus4 voicings.,G7sus4 -> G7 -> Cmaj7
+Improvisation,Reharmonization,Exercise,Quality Change,"Flipping a single diatonic chord's quality (major to minor, or minor to dominant) to alter harmonic direction.","Turn tonic Cmaj7 into Cm7 -> F7, or turn diatonic Em7 into E7 -> Am7"
+Improvisation,Reharmonization,Exercise,Secondary Dominants,Treating an upcoming target chord as a temporary tonic by placing its primary V7 chord (or chaining multiple dominants) directly before it.,B7 -> E7 -> A7 -> Dm7
+Improvisation,Reharmonization,Exercise,Dominant Circle Cycle,Cycling dominant 7ths backwards through the fifths.,E7 -> A7 -> D7 -> G7 -> C
+Improvisation,Reharmonization,Exercise,Half-Diminished Shift,Using m7b5 as a predominant approach.,Bm7b5 -> E7b9 -> Am
+Improvisation,Reharmonization,Exercise,Pedal Point,Sustaining a static bass note while upper harmony shifts.,F/C - Fm/C - C
+Improvisation,Reharmonization,Exercise,Descending Bass Line,Holding a single chord static while stepping only the bass note down chromatically or diatonically.,Am -> Am/G# -> Am/G -> Am/F# (or C -> C/B -> C/Bb -> C/A)
+Improvisation,Reharmonization,Exercise,Inner Voice Counterpoint,Keeping both bass and melody fixed while moving a middle chord tone chromatically (line cliché inside the voicing).,Over static Cm: move 5th -> #5th -> 6th -> b7th (G -> G# -> A -> Bb)
+Improvisation,Reharmonization,Exercise,Chromatic Voice Leading,Connecting chords by moving an inner or outer line smoothly by half-steps across changing roots.,C -> Cmaj7/B -> C7/Bb -> A7 (descending line C - B - Bb - A)
+Improvisation,Reharmonization,Exercise,Moo Chord,An add-two chord in first inversion used non-diatonically to support a passing bass note (e.g. Bflat2/D passing between C and C/E).,C -> Bb2/D -> C/E -> F
+Improvisation,Reharmonization,Exercise,Tenth Bass Spreads,Reharmonizing basslines into wide tenths across the keyboard.,C3 + E4 -> D3 + F4
+Improvisation,Reharmonization,Exercise,Common Tone Diminished,Delaying arrival at a target major chord by inserting a diminished 7th chord built on the same root.,Play Cdim7 (C-Eb-Gb-A) resolving directly to Cmaj7 (C-E-G-B)
+Improvisation,Reharmonization,Exercise,Diminished Passing Chords,Connecting diatonic chords via ascending chromatic diminished 7th chords.,Cmaj7 -> C#dim7 -> Dm7
+Improvisation,Reharmonization,Exercise,Rootless Diminished Sub,Replacing root of V7b9 with rootless dim7.,Bdim7 instead of G7b9
+Improvisation,Reharmonization,Exercise,Tritone Substitution,Replacing an existing dominant 7th chord (V7) with the dominant 7th built a tritone (6 half-steps) away while keeping the same 3rd and 7th guide tones.,Over Dm7 - G7 - Cmaj7: replace G7 with Db7 -> Dm7 - Db7 - Cmaj7
+Improvisation,Reharmonization,Exercise,Tritone Sub V,Inserting a non-diatonic dominant 7th a half-step above any target chord (even without a prior ii-V) to create a chromatic dominant approach.,Insert Db7 directly before Cmaj7 (Db7 -> Cmaj7) or Ab7 before Gm7 (Ab7 -> Gm7)
+Improvisation,Reharmonization,Exercise,Backdoor Resolution,Approaching a target major chord from a dominant 7th chord built a whole-step below (bVII7).,Resolving to Cmaj7 by playing Bb7 (or Bb7#11) directly before it
+Improvisation,Reharmonization,Exercise,Dominant Half-Step Below,Approaching a target chord from a dominant 7th built a half-step below (ascending chromatic resolution rather than descending tritone sub).,B7alt -> Cmaj7 or G#7alt -> Am
+Improvisation,Reharmonization,Exercise,Whole-Step Dominants,Approaching target through whole-step dominant jumps.,Bb7 -> C7
+Improvisation,Reharmonization,Exercise,Augmented Sixth Chords,"Using Italian, French, or German 6th chord resolutions.",Ab7 -> C/G -> G7
+Improvisation,Reharmonization,Exercise,Modal Interchange,"Borrowing chords from the parallel minor or other parallel modes (e.g., iv6, bVII7, bVImaj7) into a major-key progression.",In C major: borrow Fm6 or Abmaj7 before resolving to Cmaj7
+Improvisation,Reharmonization,Exercise,Minor Major 7 Sub,Substituting Minor triads with Minor-major 7 or Minor 6 shapes.,Cm(maj7) -> Cmaj7
+Improvisation,Reharmonization,Exercise,Major 7#11 Sub,Replacing standard major 7th with Lydian #11 shape.,Cmaj7(#11)
+Improvisation,Reharmonization,Exercise,Flat-III Major Sub,Replacing tonic or subdominant with flat-III major 7.,Ebmaj7 -> Cmaj7
+Improvisation,Reharmonization,Exercise,Flat-VI Major Sub,Inserting flat-VI major 7 for dramatic cinematic resolution.,Abmaj7 -> Cmaj7
+Improvisation,Reharmonization,Exercise,Phrygian Dominant Shift,Using bII major or v Minor chords from Phrygian mode.,Db/C -> Cmaj7
+Improvisation,Reharmonization,Exercise,Rhythmic Shifting,Changing the rhythmic placement or arrival point of existing chord changes to alter harmonic momentum.,"Extending dominant chord across bar line to resolve on beats 3, 4, 1"
+Improvisation,Reharmonization,Exercise,Side-Stepping,"Shifting a single chord up or down a half step before resolving, or surrounding a target chord with upper/lower half-step neighbors.",Cm7 -> Dbm7 -> Cm7
+Improvisation,Reharmonization,Exercise,Side-Step ii-V,Playing an entire ii-V progression a half step above the target ii-V progression right before resolving down.,F#m7 - B7 -> Fm7 - Bb7
+Improvisation,Reharmonization,Exercise,Chromatic Planing,Sliding identical chord shapes parallel chromatically (up or down by half steps or whole steps) into the target destination.,Dbmaj7 -> Cmaj7
+Improvisation,Reharmonization,Exercise,Chroma-Scale Step Down,Chaining full dominant or 7th chords down by consecutive half-steps into a target tonic.,Eb7 -> D7 -> Db7 -> Cmaj7
+Improvisation,Reharmonization,Exercise,Altered Dominant Expansion,"Applying b9, #9, b5, or #5 extensions to dominant chords.",G7alt -> Cmaj7
+Improvisation,Reharmonization,Exercise,Drop 2/3 Voicing,Spreading block chord voicings across registers.,Drop 2 Cmaj7 spread
+Improvisation,Reharmonization,Exercise,Quartal Harmony Stack,Reharmonizing standard triads into 4th-interval stacks.,C-F-Bb-Eb modal stack
+Improvisation,Reharmonization,Exercise,Polychord Stacking,Combining two distinct triads simultaneously for rich colors.,F# / Cmaj7
+Improvisation,Reharmonization,Exercise,Cascade Block Chords,Parallel cascading multi-hand chord blocks.,Cascading block reharm stream
+Improvisation,Reharmonization,Exercise,Coltrane Changes,Substituting standard turnarounds with major third tonal shifts.,Cmaj7 - Eb7 - Abmaj7 - B7 - Emaj7 - G7 - Cmaj7
