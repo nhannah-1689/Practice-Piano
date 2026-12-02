@@ -43,7 +43,7 @@ export function LessonChecklistView({
             <h1 className="truncate text-[15px] font-semibold leading-tight text-[#18181B] dark:text-[#F4F5F7]">
               {subcategory.name}
             </h1>
-            <p className={`truncate text-xs leading-tight ${theme.accent}`}>
+            <p className={`truncate text-xs font-medium leading-tight ${theme.accent}`}>
               {item.name}
             </p>
           </div>
@@ -51,32 +51,32 @@ export function LessonChecklistView({
           <button
             type="button"
             onClick={onRequestReset}
-            className={`min-h-[44px] shrink-0 rounded-xl px-3 text-xs font-medium ${theme.accent} transition-colors hover:bg-black/5 dark:hover:bg-white/10`}
+            className={`min-h-[44px] shrink-0 rounded-xl px-3 text-xs font-semibold ${theme.accent} transition-colors hover:bg-black/5 dark:hover:bg-white/10`}
           >
             Reset
           </button>
         </div>
       </header>
 
-      <main className="mx-auto max-w-4xl px-4 pt-3">
-        <ul className={`divide-y ${theme.cardBorder} overflow-hidden rounded-2xl border ${theme.cardBorder} ${theme.cardBg}`}>
+      <main className="mx-auto max-w-4xl px-4 pt-4">
+        <ul className={`divide-y divide-black/10 dark:divide-white/10 overflow-hidden rounded-2xl border ${theme.cardBorder} bg-white shadow-md dark:bg-[#18181B]`}>
           {subcategory.items.map((lesson) => {
             const checked = isItemChecked(item, lesson.title);
             return (
-              <li key={lesson.id} className="flex items-stretch">
+              <li key={lesson.id} className="flex items-stretch transition-colors hover:bg-black/[0.03] dark:hover:bg-white/[0.03]">
                 <button
                   type="button"
                   role="checkbox"
                   aria-checked={checked}
                   aria-label={`${checked ? 'Uncheck' : 'Check'} ${lesson.title}`}
                   onClick={() => onToggleLesson(lesson.title)}
-                  className="group flex min-h-[52px] min-w-[52px] shrink-0 items-center justify-center"
+                  className="group flex min-h-[56px] min-w-[56px] shrink-0 items-center justify-center"
                 >
                   <span
-                    className={`flex h-[26px] w-[26px] items-center justify-center rounded-full border transition-all duration-150 group-active:scale-95 ${
+                    className={`flex h-[28px] w-[28px] items-center justify-center rounded-full border-2 transition-all duration-150 group-active:scale-95 ${
                       checked
-                        ? `${theme.buttonBg} border-transparent`
-                        : `${theme.cardBorder} bg-transparent`
+                        ? `${theme.buttonBg} border-transparent shadow-sm`
+                        : `border-stone-400 bg-white dark:border-stone-500 dark:bg-[#27272A] group-hover:border-stone-600 dark:group-hover:border-stone-300`
                     }`}
                   >
                     {checked && (
@@ -85,7 +85,7 @@ export function LessonChecklistView({
                         animate={{ scale: 1, opacity: 1 }}
                         transition={{ type: 'spring', stiffness: 500, damping: 30 }}
                       >
-                        <Check className="h-3.5 w-3.5 stroke-[2.75] text-white" />
+                        <Check className="h-4 w-4 stroke-[3] text-white" />
                       </motion.span>
                     )}
                   </span>
@@ -94,12 +94,12 @@ export function LessonChecklistView({
                 <button
                   type="button"
                   onClick={() => onOpenDescription(lesson)}
-                  className="flex min-h-[52px] flex-1 items-center py-3 pr-4 pl-1 text-left transition-colors hover:bg-black/5 dark:hover:bg-white/5"
+                  className="flex min-h-[56px] flex-1 items-center py-3.5 pr-4 pl-1 text-left"
                 >
                   <span
                     className={`text-[15px] font-medium leading-snug transition-colors ${
                       checked
-                        ? 'opacity-50 line-through text-[#18181B] dark:text-[#F4F5F7]'
+                        ? 'opacity-40 line-through text-[#18181B] dark:text-[#F4F5F7]'
                         : 'text-[#18181B] dark:text-[#F4F5F7]'
                     }`}
                   >

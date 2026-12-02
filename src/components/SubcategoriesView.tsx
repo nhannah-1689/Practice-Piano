@@ -79,7 +79,7 @@ export function SubcategoriesView({
             {menuOpen && (
               <div
                 role="menu"
-                className={`absolute right-0 mt-1 w-40 overflow-hidden rounded-xl border ${theme.cardBorder} bg-white py-1 shadow-lg dark:bg-[#121214]`}
+                className={`absolute right-0 mt-1 w-40 overflow-hidden rounded-xl border ${theme.cardBorder} bg-white py-1 shadow-xl dark:bg-[#18181B]`}
               >
                 <button
                   type="button"
@@ -123,7 +123,7 @@ export function SubcategoriesView({
       <main className="mx-auto max-w-4xl px-4 pt-4">
         {subcategories.length === 0 ? (
           <div className="flex min-h-[50vh] items-center justify-center text-center">
-            <p className={`text-sm ${theme.accent}`}>
+            <p className={`text-sm font-medium ${theme.accent}`}>
               No {item.category} curriculum loaded yet.
             </p>
           </div>
@@ -139,18 +139,18 @@ export function SubcategoriesView({
                   key={subcategory.id}
                   type="button"
                   onClick={() => onSelectSubcategory(subcategory)}
-                  className={`w-full rounded-2xl border ${theme.cardBorder} ${theme.cardBg} p-4 text-left shadow-xs transition-all hover:shadow-sm active:scale-[0.995]`}
+                  className={`w-full rounded-2xl border ${theme.cardBorder} bg-white p-4 text-left shadow-md transition-all hover:shadow-lg active:scale-[0.995] dark:bg-[#18181B]`}
                 >
                   <div className="flex items-baseline justify-between gap-3">
-                    <span className="text-[15px] font-medium text-[#18181B] dark:text-[#F4F5F7]">
+                    <span className="text-[15px] font-semibold text-[#18181B] dark:text-[#F4F5F7]">
                       {subcategory.name}
                     </span>
-                    <span className={`tabular-nums shrink-0 text-xs font-medium ${theme.accent}`}>
+                    <span className={`tabular-nums shrink-0 text-xs font-semibold ${theme.accent}`}>
                       {completed} / {total}
                     </span>
                   </div>
 
-                  <div className="mt-3 h-1.5 w-full overflow-hidden rounded-full bg-black/5 dark:bg-white/10">
+                  <div className="mt-3 h-2 w-full overflow-hidden rounded-full bg-black/10 dark:bg-white/15">
                     <div
                       className={`h-full rounded-full ${theme.buttonBg} transition-[width] duration-200`}
                       style={{ width: `${percentage}%` }}
