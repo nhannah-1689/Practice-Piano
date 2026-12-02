@@ -97,7 +97,7 @@ export function LessonChecklistView({
                   className="flex min-h-[52px] flex-1 items-center py-3 pr-4 pl-1 text-left transition-colors hover:bg-black/5 dark:hover:bg-white/5"
                 >
                   <span
-                    className={`text-[15px] leading-snug transition-colors ${
+                    className={`text-[15px] font-medium leading-snug transition-colors ${
                       checked
                         ? 'opacity-50 line-through text-[#18181B] dark:text-[#F4F5F7]'
                         : 'text-[#18181B] dark:text-[#F4F5F7]'
